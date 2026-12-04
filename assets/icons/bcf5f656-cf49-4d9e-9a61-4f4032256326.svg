@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 5">
+<g id="Vector">
+<use xlink:href="#stroke0_0_140" stroke="#321214"/>
+<use xlink:href="#stroke0_0_140" stroke="#321214"/>
+</g>
+<g id="Vector_2">
+<use xlink:href="#stroke1_0_140" stroke="black"/>
+<use xlink:href="#stroke1_0_140" stroke="#321214"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_140" d="M15 8H1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="stroke1_0_140" d="M8 15L1 8L8 1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</defs>
+</svg>

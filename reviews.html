@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đánh Giá &amp; Cảm Nhận Khách Quý — Nguyệt Việt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Maven+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="nv-header-mount"></div>
+
+    <main class="page-main">
+      <nav class="nv-breadcrumb">
+        <a href="index.html">Trang Chủ</a> / <strong>Đánh Giá</strong>
+      </nav>
+
+      <div class="content-wrap">
+        <!-- Form Gửi Gắm Cảm Nhận (Figma 131:4851) -->
+        <section class="nv-card" style="max-width:920px;margin:0 auto 48px;padding:36px 40px;">
+          <div style="text-align:center;margin-bottom:24px;">
+            <h1 style="font-family:var(--font-serif);font-size:30px;color:var(--do-dam);margin-bottom:8px;">Gửi Gắm Cảm Nhận Của Bạn</h1>
+            <p style="font-size:13px;color:var(--chu-phu);">Mỗi góp ý chân thành từ Quý khách là nguồn sáng quý giá giúp các nghệ nhân Nguyệt Việt không ngừng hoàn thiện nghệ thuật ẩm thực truyền thống.</p>
+          </div>
+
+          <form id="review-form">
+            <div class="form-grid-2">
+              <div class="field-group" style="margin-bottom:0;">
+                <label>HỌ VÀ TÊN QUÝ KHÁCH *</label>
+                <input type="text" id="rv-name" class="field-input" placeholder="Ví dụ: Quốc Phong" required>
+              </div>
+              <div class="field-group" style="margin-bottom:0;">
+                <label>SỐ ĐIỆN THOẠI / THƯ ĐIỆN TỬ *</label>
+                <input type="text" id="rv-contact" class="field-input" placeholder="09xx xxx xxx" required>
+              </div>
+            </div>
+            <div class="form-grid-2" style="margin-top:14px;">
+              <div class="field-group" style="margin-bottom:0;">
+                <label>MÃ ĐƠN HÀNG (NẾU CÓ)</label>
+                <input type="text" id="rv-code" class="field-input" placeholder="NV-2026-xxxx">
+              </div>
+              <div class="field-group" style="margin-bottom:0;">
+                <label>PHẨM VẬT QUÝ KHÁCH ĐÃ THƯỞNG THỨC *</label>
+                <select id="rv-product" class="field-input">
+                  <option>Hộp Bánh Hoàn Kim</option>
+                  <option>Hương Sắc Tràng An</option>
+                  <option>Thanh Long Đỏ Hạt</option>
+                  <option>Nâu Trầm Phố Cổ</option>
+                  <option>Hộp Bánh Khuê Các</option>
+                </select>
+              </div>
+            </div>
+
+            <p style="text-align:center;font-size:12px;font-weight:700;color:var(--do-dam);margin-top:18px;">MỨC ĐỘ THẨM VỊ &amp; HÀI LÒNG CỦA QUÝ KHÁCH</p>
+            <div class="star-picker" id="star-picker">
+              <button type="button" class="star-btn is-active" data-star="1">★</button>
+              <button type="button" class="star-btn is-active" data-star="2">★</button>
+              <button type="button" class="star-btn is-active" data-star="3">★</button>
+              <button type="button" class="star-btn is-active" data-star="4">★</button>
+              <button type="button" class="star-btn is-active" data-star="5">★</button>
+            </div>
+
+            <div class="field-group">
+              <label>CẢM NHẬN CHI TIẾT CỦA QUÝ KHÁCH *</label>
+              <textarea id="rv-text" class="field-textarea" rows="3" placeholder="Chia sẻ cảm nhận về độ ngọt thanh của nhân, độ chảo mềm của vỏ nướng, nét sang trọng của hộp quà sơn mài hoặc sự ân cần của dịch vụ giao xe lạnh..." required></textarea>
+            </div>
+
+            <div style="text-align:center;">
+              <button type="submit" class="nv-btn-primary" style="min-width:260px;">GỬI LỜI TRI ÂN &amp; THẨM VỊ</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Tổng quan chỉ số thẩm vị -->
+        <section style="text-align:center;margin-bottom:44px;">
+          <h2 style="font-family:var(--font-serif);font-size:34px;color:var(--do-dam);margin-bottom:10px;">Tri Ân Tri Kỷ — Lời Khen &amp; Cảm Nhận Khách Quý</h2>
+          <p style="font-size:14px;color:var(--chu-phu);max-width:640px;margin:0 auto 28px;">“Mỹ vị hoàng cung gửi trọn nghĩa ân tình, mỗi mâm cỗ đoàn viên là một lời chúc phúc vẹn toàn”</p>
+
+          <div class="form-grid-3" style="max-width:860px;margin:0 auto;">
+            <div class="nv-card">
+              <strong style="font-family:var(--font-serif);font-size:34px;color:var(--do-dam);">4.95</strong>
+              <span style="color:var(--chu-phu);">/ 5.0</span>
+              <p style="font-size:12px;color:var(--chu-phu);margin-top:6px;">★★★★★ Đánh giá từ 1.240+ khách quý</p>
+            </div>
+            <div class="nv-card">
+              <strong style="font-family:var(--font-serif);font-size:34px;color:var(--do-dam);">98.6%</strong>
+              <p style="font-size:12px;color:var(--chu-phu);margin-top:6px;">Tái Ngộ Mùa Trăng Sau</p>
+            </div>
+            <div class="nv-card">
+              <strong style="font-family:var(--font-serif);font-size:34px;color:var(--do-dam);">100%</strong>
+              <p style="font-size:12px;color:var(--chu-phu);margin-top:6px;">Bảo Ôn Nhiệt Đạt 18°C</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Danh sách đánh giá thực tế -->
+        <section>
+          <div class="review-feed-grid" id="review-feed">
+            <article class="review-post-card">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <img src="assets/images/2d08ce97-8529-4a38-9061-ca5431ca9f86.png" alt="Trần Đức Viễn" style="width:44px;height:44px;border-radius:99px;object-fit:cover;">
+                <div>
+                  <strong style="color:var(--do-dam);display:block;">Trần Đức Viễn</strong>
+                  <span style="color:#d99126;font-size:13px;">★★★★★</span>
+                </div>
+              </div>
+              <p style="font-size:14px;color:var(--phu);line-height:22px;">Vị trà xanh đậm đà quyện trọn lớp trứng muối bùi béo, vỏ bánh nướng vàng óng phảng phất chút hương bưởi tự nhiên. Sự chỉn chu trong từng chi tiết khiến người thưởng thức như chạm đến cả một mùa trăng hoài niệm!</p>
+              <div class="review-photos-2">
+                <img src="assets/images/8c9a92d3-1c3e-415a-ba44-3bf5ffa7764a.png" alt="Ảnh đánh giá 1">
+                <img src="assets/images/3d5c0795-517e-4f4b-816d-e5b738664eec.png" alt="Ảnh đánh giá 2">
+              </div>
+            </article>
+
+            <article class="review-post-card">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <img src="assets/images/c3587295-5fee-4145-b3bb-3531f981dbac.png" alt="Vinh Bắc" style="width:44px;height:44px;border-radius:99px;object-fit:cover;">
+                <div>
+                  <strong style="color:var(--do-dam);display:block;">Vinh Bắc</strong>
+                  <span style="color:#d99126;font-size:13px;">★★★★★</span>
+                </div>
+              </div>
+              <p style="font-size:14px;color:var(--phu);line-height:22px;">Nhân đậu xanh sen hồng nhuyễn mịn tan chảy, ngọt dịu thanh tao không hề gắt cổ. Hộp quà mang sắc đỏ sơn hoàng cung vừa truyền thống lại vừa sang trọng, biếu đối tác hay người thân đều trọn vẹn nghĩa tình.</p>
+              <div class="review-photos-2">
+                <img src="assets/images/3ee5a747-68c0-45e8-8245-ca6b716a1b31.png" alt="Ảnh đánh giá 3">
+                <img src="assets/images/4a6e4ba0-6d14-42d3-9320-1dff0062ee04.png" alt="Ảnh đánh giá 4">
+              </div>
+            </article>
+
+            <article class="review-post-card">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <img src="assets/images/f8ce90de-a6c7-4566-9b2b-cc24f7931fa0.png" alt="Riki SeChi" style="width:44px;height:44px;border-radius:99px;object-fit:cover;">
+                <div>
+                  <strong style="color:var(--do-dam);display:block;">Riki SeChi</strong>
+                  <span style="color:#d99126;font-size:13px;">★★★★★</span>
+                </div>
+              </div>
+              <p style="font-size:14px;color:var(--phu);line-height:22px;">Vỏ bánh dẻo trắng ngần ôm trọn phần nhân thập cẩm đậm đà hương vị xưa, thoang thoảng chút hoa bưởi dịu dàng. Cảm giác sum vầy trọn vẹn trong từng miếng cắt, thực sự xứng đáng 5 sao!</p>
+              <div class="review-photos-2">
+                <img src="assets/images/147783f9-28cc-4574-ad82-8790744a4462.png" alt="Ảnh đánh giá 5">
+                <img src="assets/images/1c937b78-f984-4124-8a84-5a2ea5d569a7.png" alt="Ảnh đánh giá 6">
+              </div>
+            </article>
+
+            <article class="review-post-card">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <img src="assets/images/febaccf9-b83e-46a2-902c-94e941bd3dad.png" alt="Nhà Nghiên Cứu Vũ Thế Cương" style="width:44px;height:44px;border-radius:99px;object-fit:cover;">
+                <div>
+                  <strong style="color:var(--do-dam);display:block;">Nhà Nghiên Cứu Vũ Thế Cương</strong>
+                  <span style="color:#d99126;font-size:13px;">★★★★★</span>
+                </div>
+              </div>
+              <p style="font-size:14px;color:var(--phu);line-height:22px;">“Vị sen nhuyễn mịn thoang thoảng hương cốm làng Vòng, vỏ nướng mỏng tang quyện khí ngọt tao nhã. Hiếm có thương hiệu nào giữ được khí chất cung đình thuần hậu đến thế!”</p>
+              <div class="review-photos-2">
+                <img src="assets/images/ed872243-f196-430e-9783-d170da5b4638.png" alt="Ảnh đánh giá 7">
+                <img src="assets/images/beff3f4c-f789-4baa-a37d-c6890bfa5d37.png" alt="Ảnh đánh giá 8">
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="nv-footer-mount"></div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    (function () {
+      let stars = 5;
+      const starBtns = Array.from(document.querySelectorAll('.star-btn'));
+      starBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          stars = Number(btn.dataset.star);
+          starBtns.forEach((b, i) => b.classList.toggle('is-active', i < stars));
+        });
+      });
+
+      document.getElementById('review-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('rv-name').value.trim();
+        const text = document.getElementById('rv-text').value.trim();
+        const prod = document.getElementById('rv-product').value;
+        const card = document.createElement('article');
+        card.className = 'review-post-card';
+        card.innerHTML = `
+          <div>
+            <strong style="color:var(--do-dam);display:block;">${name}</strong>
+            <span style="color:#d99126;font-size:13px;">${'★'.repeat(stars)}${'☆'.repeat(5 - stars)} · ${prod}</span>
+          </div>
+          <p style="font-size:14px;color:var(--phu);line-height:22px;">${text}</p>
+        `;
+        document.getElementById('review-feed').prepend(card);
+        NVStore.showToast('Cảm ơn Quý khách đã gửi gắm cảm nhận!');
+        this.reset();
+      });
+    })();
+  </script>
+</body>
+</html>

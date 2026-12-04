@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanh Toán &amp; Thông Tin Giao Hàng — Nguyệt Việt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Maven+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="nv-header-mount"></div>
+
+    <main class="page-main">
+      <nav class="nv-breadcrumb">
+        <a href="index.html">Trang Chủ</a> / <a href="cart.html">Giỏ Hàng</a> / <strong>Thanh Toán</strong>
+      </nav>
+
+      <div class="checkout-wrap">
+        <div class="stepper-bar">
+          <a href="cart.html" class="step-node is-done">
+            <span class="step-num">1</span>
+            <div class="step-meta"><small>ĐÃ HOÀN TẤT</small><strong>Giỏ Hàng</strong></div>
+          </a>
+          <div class="step-node is-active">
+            <span class="step-num">2</span>
+            <div class="step-meta"><small>BƯỚC HIỆN TẠI</small><strong>Thông Tin Giao &amp; Thiệp Viết</strong></div>
+          </div>
+          <div class="step-node">
+            <span class="step-num">3</span>
+            <div class="step-meta"><small>HOÀN TẤT</small><strong>Thanh Toán An Tâm</strong></div>
+          </div>
+        </div>
+
+        <form id="checkout-form" class="flow-grid">
+          <!-- Cột trái -->
+          <div style="display:flex;flex-direction:column;gap:22px;">
+            <section class="nv-card">
+              <h2 class="form-section-title">Thông Tin Nhận Bánh</h2>
+
+              <div class="form-grid-2" id="receiver-type">
+                <label class="pay-option is-selected" style="margin-bottom:0;">
+                  <input type="radio" name="recvType" value="self" checked>
+                  <span><strong style="display:block;font-size:14px;">Tôi là người nhận hàng</strong><small style="color:var(--chu-phu);">Giao đến tư gia hoặc văn phòng</small></span>
+                </label>
+                <label class="pay-option" style="margin-bottom:0;">
+                  <input type="radio" name="recvType" value="gift">
+                  <span><strong style="display:block;font-size:14px;">Tôi gửi tặng người thân / Đối tác</strong><small style="color:var(--chu-phu);">Gói quà tặng kèm thiệp trang trọng</small></span>
+                </label>
+              </div>
+
+              <div class="field-group" style="margin-top:16px;">
+                <label for="f-name">Họ và tên quý khách *</label>
+                <input type="text" id="f-name" class="field-input" value="Nguyễn Quốc Phong" required>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field-group" style="margin-bottom:0;">
+                  <label for="f-phone">Số điện thoại liên lạc *</label>
+                  <input type="tel" id="f-phone" class="field-input" value="0918 293 888" required>
+                </div>
+                <div class="field-group" style="margin-bottom:0;">
+                  <label for="f-email">Thư điện tử (Email) *</label>
+                  <input type="email" id="f-email" class="field-input" value="quocphong@gmail.com" required>
+                </div>
+              </div>
+
+              <div class="form-grid-3" style="margin-top:14px;">
+                <div class="field-group" style="margin-bottom:0;">
+                  <label for="f-city">Tỉnh / Thành phố *</label>
+                  <input type="text" id="f-city" class="field-input" value="Hà Nội" required>
+                </div>
+                <div class="field-group" style="margin-bottom:0;">
+                  <label for="f-district">Quận / Huyện *</label>
+                  <input type="text" id="f-district" class="field-input" value="Quận Hoàn Kiếm" required>
+                </div>
+                <div class="field-group" style="margin-bottom:0;">
+                  <label for="f-ward">Phường / Xã *</label>
+                  <input type="text" id="f-ward" class="field-input" value="Phường Tràng Tiền" required>
+                </div>
+              </div>
+
+              <div class="field-group" style="margin-top:14px;">
+                <label for="f-addr">Địa chỉ chi tiết (Số nhà, tên đường, tên tòa nhà) *</label>
+                <input type="text" id="f-addr" class="field-input" value="Biệt thự số 08, Phố Tràng Tiền, Quận Hoàn Kiếm" required>
+              </div>
+
+              <div class="field-group" style="margin-bottom:0;">
+                <label for="f-note">Ghi chú giao bánh mùa trăng</label>
+                <textarea id="f-note" class="field-textarea" rows="2">Vui lòng giao giờ hành chính trước 16h30, điện thoại trước 20 phút để tôi đón nhận.</textarea>
+              </div>
+            </section>
+
+            <section class="nv-card">
+              <h2 class="form-section-title">Phương Pháp Vận Chuyển</h2>
+              <label class="pay-option is-selected">
+                <input type="radio" name="shipping" value="Giao Hỏa Tốc 2H Xe Lạnh Chuyên Dụng" checked>
+                <div style="flex:1;">
+                  <div style="display:flex;justify-content:space-between;">
+                    <strong>Giao Hỏa Tốc 2H Xe Lạnh Chuyên Dụng</strong>
+                    <strong style="color:#1a9c5a;">Miễn Phí</strong>
+                  </div>
+                  <p style="font-size:12px;color:var(--chu-phu);margin-top:4px;">Áp dụng Hà Nội &amp; TP.HCM. Bánh được giữ lạnh nhiệt độ chuẩn 22°C – 24°C, bảo toàn dáng hoa văn hoàng gia và độ mềm đều của vỏ bánh nướng tươi.</p>
+                </div>
+              </label>
+              <label class="pay-option" style="margin-bottom:0;">
+                <input type="radio" name="shipping" value="Giao Tiêu Chuẩn Thùng Giữ Nhiệt Toàn Quốc (24 - 48H)">
+                <div style="flex:1;">
+                  <div style="display:flex;justify-content:space-between;">
+                    <strong>Giao Tiêu Chuẩn Thùng Giữ Nhiệt Toàn Quốc (24 - 48H)</strong>
+                    <strong style="color:#1a9c5a;">Miễn Phí</strong>
+                  </div>
+                  <p style="font-size:12px;color:var(--chu-phu);margin-top:4px;">Đóng gói chống va đập 3 lớp kèm túi gel mát cho các tỉnh thành ngoài Hà Nội &amp; TP.HCM.</p>
+                </div>
+              </label>
+            </section>
+
+            <section class="nv-card">
+              <h2 class="form-section-title">Phương Thức Thanh Toán An Toàn</h2>
+              <label class="pay-option is-selected">
+                <input type="radio" name="payment" value="qr" checked>
+                <div>
+                  <strong>Quét Mã VietQR Động 24/7 (Khuyên dùng)</strong>
+                  <p style="font-size:12px;color:var(--chu-phu);margin-top:4px;">Hệ thống sinh mã QR khớp số tiền tự động. Quét mở app ngân hàng và xác nhận thành công ngay lập tức.</p>
+                </div>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="payment" value="card">
+                <div>
+                  <strong>Thẻ Quốc Tế (Visa / Master / JCB / Amex)</strong>
+                  <p style="font-size:12px;color:var(--chu-phu);margin-top:4px;">Cổng thanh toán bảo mật tiêu chuẩn 3D-Secure 2.0 chuẩn quốc tế.</p>
+                </div>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="payment" value="cod">
+                <div>
+                  <strong>Thanh Toán Khi Nhận Bánh (COD Đồng Kiểm)</strong>
+                  <p style="font-size:12px;color:var(--chu-phu);margin-top:4px;">Kiểm tra hộp bánh, niêm phong sáp và túi gấm đầy đủ trước khi gửi tiền mặt cho nhân viên giao vận.</p>
+                </div>
+              </label>
+              <label class="pay-option" style="margin-bottom:0;">
+                <input type="radio" name="payment" value="b2b">
+                <div>
+                  <strong>Hợp Đồng &amp; Chuyển Khoản Doanh Nghiệp (B2B)</strong>
+                  <p style="font-size:12px;color:var(--chu-phu);margin-top:4px;">Dành cho công ty đặt số lượng quà biếu đối tác, thanh toán qua tài khoản pháp nhân kèm biên bản nghiệm thu &amp; hợp đồng.</p>
+                </div>
+              </label>
+            </section>
+          </div>
+
+          <!-- Cột phải: Tóm tắt đơn hàng -->
+          <aside class="nv-card nv-card--top-accent">
+            <h2 class="form-section-title">Tóm Tắt Đơn Hàng</h2>
+            <div id="co-items" style="display:flex;flex-direction:column;gap:12px;margin-bottom:18px;"></div>
+
+            <div class="summary-row"><span>Tạm tính bánh &amp; trà hảo hạng:</span><strong id="co-sub">0 vnđ</strong></div>
+            <div class="summary-row"><span>Phí vận chuyển xe lạnh giữ nhiệt:</span><strong style="color:#1a9c5a;">Miễn phí</strong></div>
+            <div class="summary-row"><span>Hộp sơn mài, túi gấm, thiệp thư pháp:</span><strong>0₫ (Đặc quyền tặng)</strong></div>
+
+            <div class="summary-total-row" style="margin:14px 0 18px;">
+              <strong style="font-size:16px;color:var(--do-dam);">Tổng Thanh Toán</strong>
+              <strong id="co-total" style="font-family:var(--font-serif);font-size:26px;color:var(--do-dam);">0 vnđ</strong>
+            </div>
+
+            <button type="submit" class="nv-btn-primary" id="btn-submit-order" style="width:100%;height:50px;">Xác Nhận Đặt Hàng &amp; Thanh Toán</button>
+            <p style="font-size:11px;color:var(--chu-phu);text-align:center;margin-top:10px;">Bằng việc bấm xác nhận, quý khách đồng ý với <a href="policy.html" style="text-decoration:underline;color:var(--do-ruou);">Quy định dịch vụ &amp; Chính sách bảo mật</a> của Nguyệt Việt.</p>
+          </aside>
+        </form>
+      </div>
+    </main>
+
+    <div id="nv-footer-mount"></div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    (function () {
+      const cart = NVStore.getCart();
+      const subtotal = NVStore.getCartSubtotal();
+
+      document.getElementById('co-items').innerHTML = cart.map(item => `
+        <div style="display:flex;gap:12px;align-items:center;">
+          <img src="${item.image}" alt="${item.name}" style="width:56px;height:56px;border-radius:6px;object-fit:cover;flex-shrink:0;">
+          <div style="flex:1;">
+            <strong style="font-size:14px;color:var(--do-dam);display:block;">${item.name} × ${item.qty}</strong>
+            <small style="font-size:11px;color:var(--chu-phu);">${item.variant || ''}</small>
+          </div>
+          <strong style="font-size:14px;color:var(--do-dam);white-space:nowrap;">${NVStore.formatVND(item.price * item.qty)}</strong>
+        </div>
+      `).join('');
+
+      const totalStr = NVStore.formatVND(subtotal);
+      document.getElementById('co-sub').textContent = totalStr;
+      document.getElementById('co-total').textContent = totalStr;
+      document.getElementById('btn-submit-order').textContent = `Xác Nhận Đặt Hàng & Thanh Toán (${totalStr})`;
+
+      document.querySelectorAll('.pay-option input[type="radio"]').forEach(r => {
+        r.addEventListener('change', () => {
+          const name = r.name;
+          document.querySelectorAll(`input[name="${name}"]`).forEach(x => {
+            x.closest('.pay-option').classList.toggle('is-selected', x.checked);
+          });
+        });
+      });
+
+      document.getElementById('checkout-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const pay = document.querySelector('input[name="payment"]:checked').value;
+        const order = {
+          code: 'NV-2026-' + Math.floor(1000 + Math.random() * 9000),
+          date: new Date().toLocaleDateString('vi-VN'),
+          customerName: document.getElementById('f-name').value.trim(),
+          phone: document.getElementById('f-phone').value.trim(),
+          email: document.getElementById('f-email').value.trim(),
+          address: `${document.getElementById('f-addr').value.trim()}, ${document.getElementById('f-ward').value.trim()}, ${document.getElementById('f-district').value.trim()}, ${document.getElementById('f-city').value.trim()}`,
+          note: document.getElementById('f-note').value.trim(),
+          shippingMethod: document.querySelector('input[name="shipping"]:checked').value,
+          paymentMethod: pay === 'qr' ? 'Quét Mã VietQR Động 24/7' : pay === 'cod' ? 'Thanh Toán Khi Nhận Bánh (COD)' : 'Chuyển khoản / Thẻ',
+          items: cart,
+          subtotal: subtotal,
+          shipping: 0,
+          discount: 0,
+          total: subtotal
+        };
+        NVStore.saveLastOrder(order);
+        if (pay === 'qr' || pay === 'b2b') {
+          window.location.href = 'payment-qr.html';
+        } else {
+          window.location.href = 'order-success.html';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

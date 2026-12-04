@@ -1,0 +1,102 @@
+/* ==========================================================================
+   Nguyệt Việt — Design Tokens & Reset (100% bám sát Figma CD2)
+   ========================================================================== */
+:root {
+  /* Bảng màu chính từ Figma */
+  --nen: #fff4e8;
+  --kem: #fff8ee;
+  --kem-header: #f8e1c7;
+  --trang-n2: #fcfaf8;
+  --trang: #ffffff;
+  --do-ruou: #7c1828;
+  --do-dam: #500211;
+  --do-toi: #6b1d2f;
+  --phu: #321214;
+  --chu-phu: #633134;
+  --chu-xam: #554242;
+  --vang-kim: #d4af37;
+  --vang-mat: #efa84d;
+  --vang-vien: #b8893a;
+  --cam-truyen-thong: #b75600;
+  --do-hien-dai: #aa001b;
+  --do-nut-hien-dai: #be0d1a;
+  --xanh-dem: #011142;
+  --xanh-reu: #7e775a;
+  --hong-nhat: #ffe9e3;
+
+  /* Kiểu chữ chuẩn Google Fonts từ Figma */
+  --font-serif: 'Lora', Georgia, serif;
+  --font-sans: 'Maven Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Easing chuẩn theo Prototype Figma */
+  --ease-figma-out: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-figma-inout: cubic-bezier(0.42, 0, 0.58, 1);
+  --ease-carousel: cubic-bezier(0.98, 0, 0.06, 1);
+
+  /* Bố cục */
+  --max-w: 1440px;
+  --header-h: 68px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--nen);
+  color: var(--phu);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+
+.page-shell {
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  background-color: var(--nen);
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-main {
+  flex: 1;
+  padding-top: var(--header-h);
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thông Tin Tài Khoản — Nguyệt Việt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Maven+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="nv-header-mount"></div>
+
+    <main class="page-main">
+      <nav class="nv-breadcrumb">
+        <a href="index.html">Trang Chủ</a> / <a href="account.html">Tài Khoản</a> / <strong>Thông Tin Tài Khoản</strong>
+      </nav>
+
+      <div class="content-wrap">
+        <header style="margin-bottom:28px;">
+          <h1 style="font-family:var(--font-serif);font-size:32px;color:var(--do-dam);margin-bottom:6px;">THÔNG TIN TÀI KHOẢN</h1>
+          <p style="font-size:14px;color:var(--chu-phu);">Kính chào Quý khách. Nơi lưu trữ phong vị yêu thích, đặc quyền ngự yến và hành trình giao gửi thức quà đoàn viên.</p>
+        </header>
+
+        <div class="account-layout">
+          <aside style="display:flex;flex-direction:column;gap:18px;">
+            <div class="nv-card">
+              <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+                <img src="assets/images/94eb102a-2742-42a9-8da0-c85bce5ddf15.png" alt="Nguyễn Quốc Phong" style="width:52px;height:52px;border-radius:10px;object-fit:cover;">
+                <strong style="font-family:var(--font-serif);font-size:16px;color:var(--do-dam);">NGUYỄN QUỐC PHONG</strong>
+              </div>
+              <a href="account.html" class="account-nav-item is-active"><span>Thông Tin Cá Nhân</span><span>›</span></a>
+              <a href="orders.html" class="account-nav-item"><span>Lịch sử mua hàng</span><span>›</span></a>
+              <a href="forgot-password.html" class="account-nav-item"><span>Đổi Mật Khẩu &amp; Bảo Mật</span><span>›</span></a>
+              <a href="login.html" class="account-nav-item" style="color:#b42318;margin-top:8px;"><span>Đăng Xuất Khỏi Tài Khoản</span></a>
+            </div>
+
+            <div class="nv-card" style="background:var(--do-dam);color:var(--kem);">
+              <small style="color:#f5d388;font-weight:700;">TỔNG QUẢN GIA MÙA TRĂNG</small>
+              <p style="font-size:13px;color:var(--kem-header);margin:8px 0 12px;">Cần đóng dấu ấn triện riêng cho hộp quà biếu đối tác ngoại giao? Liên hệ chuyên viên tư vấn cao cấp 24/7.</p>
+              <a href="tel:0123456789" style="color:#f5d388;font-weight:700;font-size:13px;">Gọi ngay 0123456789 →</a>
+            </div>
+          </aside>
+
+          <div style="display:flex;flex-direction:column;gap:24px;">
+            <section class="nv-card">
+              <h2 style="font-family:var(--font-serif);font-size:22px;color:var(--do-dam);margin-bottom:4px;">Thông Tin Hồ Sơ Khách Quý</h2>
+              <p style="font-size:13px;color:var(--chu-phu);margin-bottom:20px;">Cập nhật thông tin để Nguyệt Việt phục vụ chu đáo nhất trong mùa trăng.</p>
+
+              <form id="profile-form">
+                <div class="form-grid-2">
+                  <div class="field-group" style="margin-bottom:0;">
+                    <label>HỌ VÀ TÊN QUÝ KHÁCH *</label>
+                    <input type="text" class="field-input" value="Nguyễn Quốc Phong" required>
+                  </div>
+                  <div class="field-group" style="margin-bottom:0;">
+                    <label>SINH NGÀY</label>
+                    <input type="text" class="field-input" value="18/08/1988">
+                  </div>
+                </div>
+                <div class="form-grid-2" style="margin-top:14px;">
+                  <div class="field-group" style="margin-bottom:0;">
+                    <label>SỐ ĐIỆN THOẠI LIÊN HỆ *</label>
+                    <input type="tel" class="field-input" value="0923553456" required>
+                  </div>
+                  <div class="field-group" style="margin-bottom:0;">
+                    <label>THƯ ĐIỆN TỬ (EMAIL NHẬN HÓA ĐƠN) *</label>
+                    <input type="email" class="field-input" value="quocphong@gmail.com" required>
+                  </div>
+                </div>
+
+                <div style="margin:18px 0;">
+                  <p style="font-size:12px;font-weight:700;color:var(--phu);margin-bottom:10px;">SỞ THÍCH PHONG VỊ NGỰ YẾN</p>
+                  <div style="display:flex;flex-wrap:wrap;gap:10px;" id="taste-chips">
+                    <button type="button" class="taste-chip is-selected">✓ Bánh nướng truyền thống thập cẩm vị cổ</button>
+                    <button type="button" class="taste-chip is-selected">✓ Bánh lava trứng muối hoàng kim chảy</button>
+                    <button type="button" class="taste-chip is-selected">✓ Trà cổ thụ Shan Tuyết ướp sen</button>
+                    <button type="button" class="taste-chip">+ Vị thanh nhẹ ít ngọt (Healthy)</button>
+                    <button type="button" class="taste-chip">+ Bánh dẻo hoa bưởi cốm dẻo</button>
+                  </div>
+                </div>
+
+                <div style="display:flex;justify-content:flex-end;gap:12px;">
+                  <button type="reset" class="nv-btn-outline" style="height:42px;font-size:14px;">Hủy Bỏ</button>
+                  <button type="submit" class="nv-btn-primary" style="height:42px;font-size:14px;">Lưu Thay Đổi Hồ Sơ</button>
+                </div>
+              </form>
+            </section>
+
+            <section class="nv-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+                <div>
+                  <small style="font-size:11px;color:var(--vang-vien);font-weight:700;">ĐỊA ĐIỂM NHẬN BÁNH</small>
+                  <h2 style="font-family:var(--font-serif);font-size:20px;color:var(--do-dam);">Sổ Địa Chỉ Giao Thức Quà</h2>
+                </div>
+                <button type="button" class="nv-btn-outline" style="height:36px;font-size:12px;padding:0 14px;" onclick="NVStore.showToast('Sổ địa chỉ mặc định đã được xác thực!')">Chỉnh sửa địa chỉ</button>
+              </div>
+              <div style="background:#fdf5f1;border-left:4px solid var(--do-dam);border-radius:10px;padding:18px;">
+                <span style="background:#6f5222;color:#fff;font-size:10px;font-weight:700;padding:3px 8px;border-radius:4px;">ĐỊA CHỈ MẶC ĐỊNH</span>
+                <strong style="display:block;font-size:16px;color:var(--do-dam);margin:8px 0 4px;">Nguyễn Quốc Phong</strong>
+                <p style="font-size:14px;color:var(--phu);">613 Âu Cơ, Tân Phú, Hồ Chí Minh</p>
+                <p style="font-size:12px;color:var(--chu-phu);margin-top:6px;">Nguyễn Quốc Phong · 01234567890 · Vận Chuyển Trong Nội Thành</p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="nv-footer-mount"></div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    document.getElementById('taste-chips').addEventListener('click', (e) => {
+      const btn = e.target.closest('.taste-chip');
+      if (btn) btn.classList.toggle('is-selected');
+    });
+    document.getElementById('profile-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      NVStore.showToast('Đã lưu thay đổi hồ sơ khách quý!');
+    });
+  </script>
+</body>
+</html>

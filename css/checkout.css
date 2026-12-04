@@ -1,0 +1,431 @@
+/* ==========================================================================
+   Nguyệt Việt — Luồng Mua Hàng (Giỏ Hàng, Thanh Toán, VietQR, Thành Công, Giao Hàng, Hóa Đơn)
+   ========================================================================== */
+
+.checkout-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px 72px;
+}
+
+/* --- Thanh tiến trình 3 bước --- */
+.stepper-bar {
+  background: var(--trang);
+  border-radius: 12px;
+  padding: 18px 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 10px rgba(50, 18, 20, 0.04);
+}
+
+.step-node {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #9e8c8c;
+}
+
+.step-node.is-active,
+.step-node.is-done {
+  color: var(--do-dam);
+}
+
+.step-num {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: #f4ebe6;
+  color: #8c7b7b;
+  font-weight: 700;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-node.is-active .step-num {
+  background: var(--do-dam);
+  color: var(--kem);
+}
+
+.step-node.is-done .step-num {
+  background: #f5d388;
+  color: var(--do-dam);
+}
+
+.step-meta small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.step-meta strong {
+  font-size: 15px;
+}
+
+/* --- Bố cục 2 cột Giỏ hàng / Thanh toán / QR --- */
+.flow-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 0.95fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.nv-card {
+  background: var(--trang);
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid rgba(124, 24, 40, 0.1);
+  box-shadow: 0 4px 16px rgba(50, 18, 20, 0.04);
+}
+
+.nv-card--tinted {
+  background: #fdf4ee;
+}
+
+.nv-card--top-accent {
+  border-top: 4px solid var(--do-dam);
+}
+
+/* Item trong giỏ hàng */
+.cart-item-card {
+  background: #fdf6f1;
+  border: 1px solid rgba(124, 24, 40, 0.12);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  gap: 18px;
+  margin-bottom: 16px;
+}
+
+.cart-item-img {
+  width: 112px;
+  height: 112px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cart-item-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cart-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cart-item-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--do-dam);
+}
+
+.cart-item-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-remove-item {
+  font-size: 13px;
+  color: #b42318;
+  font-weight: 600;
+}
+
+.btn-remove-item:hover {
+  text-decoration: underline;
+}
+
+/* Giỏ hàng trống */
+.empty-cart-card {
+  max-width: 780px;
+  margin: 32px auto;
+  background: var(--trang);
+  border-radius: 14px;
+  padding: 64px 40px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(50, 18, 20, 0.06);
+}
+
+.empty-cart-icon {
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+  background: #fdf4e3;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form thanh toán */
+.form-section-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--do-dam);
+  margin-bottom: 16px;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.field-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--phu);
+}
+
+.field-input,
+.field-textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(124, 24, 40, 0.2);
+  background: #fdf5f1;
+  color: var(--phu);
+  font-size: 14px;
+}
+
+.field-input:focus,
+.field-textarea:focus {
+  outline: none;
+  border-color: var(--do-ruou);
+  background: var(--trang);
+}
+
+.pay-option {
+  border: 1.5px solid rgba(124, 24, 40, 0.16);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.pay-option.is-selected {
+  border-color: var(--do-ruou);
+  background: #fff7f4;
+}
+
+/* VietQR Box */
+.qr-layout {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 24px;
+  align-items: start;
+  margin: 20px 0;
+}
+
+.qr-frame {
+  background: #fdf5f1;
+  border: 1px solid rgba(124, 24, 40, 0.16);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.qr-frame img {
+  width: 180px;
+  height: 180px;
+  margin: 10px auto;
+  object-fit: contain;
+}
+
+.bank-row {
+  background: #fdf5f1;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bank-row small {
+  display: block;
+  font-size: 11px;
+  color: var(--chu-phu);
+}
+
+.bank-row strong {
+  font-size: 16px;
+  color: var(--do-dam);
+}
+
+.btn-copy {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(124, 24, 40, 0.25);
+  background: var(--trang);
+  color: var(--do-dam);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.btn-copy:hover {
+  background: var(--do-dam);
+  color: var(--kem);
+}
+
+/* Đặt hàng thành công */
+.success-hero {
+  max-width: 820px;
+  margin: 24px auto 48px;
+  text-align: center;
+  padding: 48px 32px;
+  background: radial-gradient(circle at top, #fff1d6 0%, var(--nen) 70%);
+  border-radius: 16px;
+}
+
+.success-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+
+.success-meta-card {
+  background: var(--trang);
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 2px 10px rgba(50, 18, 20, 0.05);
+}
+
+/* Quá trình giao hàng */
+.delivery-banner {
+  background: linear-gradient(135deg, #4b0812, #6d1221);
+  color: var(--kem);
+  padding: 32px 80px;
+  margin-bottom: 32px;
+}
+
+.delivery-status-bar {
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(248, 225, 199, 0.2);
+  border-radius: 10px;
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.timeline-step {
+  display: flex;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(124, 24, 40, 0.08);
+}
+
+.timeline-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 99px;
+  background: #1a9c5a;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.timeline-dot--current {
+  background: #d9822b;
+}
+
+.timeline-dot--pending {
+  background: #e5d8d2;
+  color: var(--chu-xam);
+}
+
+/* Hóa đơn điện tử */
+.invoice-sheet {
+  max-width: 1040px;
+  margin: 0 auto 72px;
+  background: var(--trang);
+  border-radius: 12px;
+  border-top: 5px solid var(--do-dam);
+  padding: 40px 44px;
+  box-shadow: 0 8px 30px rgba(50, 18, 20, 0.08);
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+}
+
+.invoice-table th {
+  background: var(--do-dam);
+  color: var(--kem);
+  padding: 12px 14px;
+  font-size: 12px;
+  text-align: left;
+}
+
+.invoice-table td {
+  padding: 14px;
+  border-bottom: 1px solid #f0e4df;
+  font-size: 14px;
+}
+
+@media (max-width: 860px) {
+  .flow-grid,
+  .qr-layout,
+  .form-grid-2,
+  .form-grid-3,
+  .stepper-bar,
+  .success-meta-grid {
+    grid-template-columns: 1fr;
+  }
+  .checkout-wrap,
+  .delivery-banner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .invoice-sheet {
+    padding: 24px 18px;
+  }
+}

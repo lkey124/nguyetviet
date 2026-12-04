@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thực Đơn Bánh Trung Thu Hoàng Gia — Nguyệt Việt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Maven+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="nv-header-mount"></div>
+
+    <main class="page-main">
+      <!-- Banner Thực Đơn (Figma 1517:16836) -->
+      <section class="menu-hero">
+        <div>
+          <p class="menu-hero-crumb"><a href="index.html">Trang Chủ</a> / Sản Phẩm</p>
+          <h1 class="menu-hero-title">Tuyển Tập Mỹ Vị Mùa Trăng</h1>
+          <p class="menu-hero-sub">Thực Đơn Bánh Trung Thu Hoàng Gia</p>
+          <p class="menu-hero-desc">Mỗi chiếc bánh là một tác phẩm nghệ thuật đúc kết từ tinh hoa nguyên liệu bốn phương, gìn giữ trọn vẹn phong vị cung đình bên cạnh những khúc biến tấu đương đại dành cho mùa đoàn viên sum vầy.</p>
+
+          <div class="menu-hero-stats">
+            <div>
+              <p class="menu-stat-val">18+</p>
+              <p class="menu-stat-label">Vị bánh nghệ nhân</p>
+            </div>
+            <div>
+              <p class="menu-stat-val">100%</p>
+              <p class="menu-stat-label">Tự nhiên thượng hạng</p>
+            </div>
+            <div>
+              <p class="menu-stat-val">18°C</p>
+              <p class="menu-stat-label">Xe lạnh bảo ôn</p>
+            </div>
+          </div>
+
+          <div class="menu-hero-actions">
+            <a href="boxes.html" class="menu-btn-gold">Khám Phá Hộp Quà →</a>
+            <a href="#danh-sach-banh" class="menu-btn-ghost">Chọn Vị Lẻ</a>
+          </div>
+        </div>
+
+        <div class="menu-hero-img-frame">
+          <img src="assets/images/8223d8a9-a28f-459d-a409-11f2ef54c30a.png" alt="Hộp Bánh Trung Thu Hoàng Gia Nguyệt Việt">
+        </div>
+      </section>
+
+      <!-- Thanh lọc & sắp xếp -->
+      <section class="menu-toolbar" id="danh-sach-banh">
+        <div class="menu-tabs" id="menu-tabs">
+          <button type="button" class="menu-tab is-active" data-cat="all">Tất Cả Phẩm Vật</button>
+          <button type="button" class="menu-tab" data-cat="hop">Hộp Quà Bánh Trung Thu</button>
+          <button type="button" class="menu-tab" data-cat="truyen-thong">Bánh Trung Thu Truyền Thống</button>
+          <button type="button" class="menu-tab" data-cat="hien-dai">Bánh Trung Thu Hiện Đại</button>
+        </div>
+
+        <div class="menu-sort-row">
+          <label for="menu-sort">Sắp xếp:</label>
+          <select id="menu-sort" class="menu-sort-select">
+            <option value="default">Mặc định</option>
+            <option value="price-asc">Giá: Thấp đến Cao</option>
+            <option value="price-desc">Giá: Cao đến Thấp</option>
+            <option value="name">Tên A – Z</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Lưới sản phẩm -->
+      <section class="product-grid-wrap">
+        <div class="product-grid" id="menu-product-grid"></div>
+        <div class="menu-pagination" id="menu-pagination"></div>
+      </section>
+
+      <!-- Khối 2 cột Độc Bản Hóa & Doanh Nghiệp VIP -->
+      <section class="menu-promo-grid">
+        <div class="promo-custom-card">
+          <p style="font-size:11px;font-weight:700;color:var(--vang-vien);letter-spacing:0.8px;">ĐỘC BẢN HÓA LỄ VẬT</p>
+          <h2 style="font-family:var(--font-serif);font-size:32px;line-height:1.25;color:var(--do-dam);">Phối Vị Yêu Thương<br>Gói Trọn Lời Muốn Nói</h2>
+          <p style="font-size:14px;color:var(--chu-phu);line-height:22px;">Không bị bó buộc bởi thực đơn cố định. Bạn hoàn toàn có thể chọn kiểu dáng hộp sơn mài và tự tay ghép 4 hoặc 6 vị bánh theo đúng sở thích của từng người thân trong gia đình.</p>
+
+          <div class="promo-step">
+            <span class="promo-step-num">1</span>
+            <div>
+              <strong style="display:block;font-size:14px;color:var(--do-dam);">Chọn Quy Cách Vỏ Hộp</strong>
+              <span style="font-size:12px;color:var(--chu-phu);">Hộp 2 bánh thanh tao, hộp 4 bánh đoàn viên hoặc hộp 6 bánh hoàng triều.</span>
+            </div>
+          </div>
+          <div class="promo-step">
+            <span class="promo-step-num">2</span>
+            <div>
+              <strong style="display:block;font-size:14px;color:var(--do-dam);">Tự Do Ghép Từng Vị Bánh Yêu Thích</strong>
+              <span style="font-size:12px;color:var(--chu-phu);">Kết hợp bánh nướng, bánh lava và bánh dẻo theo khẩu vị từng thế hệ.</span>
+            </div>
+          </div>
+          <div class="promo-step">
+            <span class="promo-step-num">3</span>
+            <div>
+              <strong style="display:block;font-size:14px;color:var(--do-dam);">Gửi Gắm Thiệp Thư Viết Tay &amp; Khắc Tên Miễn Phí</strong>
+              <span style="font-size:12px;color:var(--chu-phu);">Nguyệt Việt viết tặng lời chúc thư pháp trên giấy dó thủ công.</span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px;">
+            <a href="boxes.html" class="nv-btn-primary" style="height:44px;font-size:14px;">Bắt Đầu Phối Hộp Ngay</a>
+            <span style="font-size:12px;color:var(--chu-phu);">Giá linh hoạt theo từng vị bánh chọn.</span>
+          </div>
+        </div>
+
+        <div class="promo-vip-card">
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <span class="promo-vip-badge">DOANH NGHIỆP &amp; ĐỐI TÁC</span>
+            <h2 style="font-family:var(--font-serif);font-size:28px;line-height:1.3;color:var(--kem);">Giải Pháp Quà Tặng Mùa Trăng Doanh Nghiệp VIP</h2>
+            <p style="font-size:14px;line-height:22px;color:var(--kem-header);">Gửi lời tri ân trang trọng đến đối tác chiến lược và cán bộ nhân viên với giải pháp quà tặng đóng gói trọn gói, nâng tầm thương hiệu.</p>
+            <ul class="promo-vip-list">
+              <li>✓ Chiết khấu hấp dẫn lên đến 25% cho đơn hàng sớm</li>
+              <li>✓ In khắc logo công ty mạ nhũ vàng dập nổi lên hộp</li>
+              <li>✓ Giao mẫu nếm thử &amp; thiệp mẫu tận văn phòng miễn phí</li>
+              <li>✓ Hóa đơn VAT &amp; Hợp đồng nghiệm thu minh bạch nhanh chóng</li>
+            </ul>
+          </div>
+          <div style="text-align:center;">
+            <a href="about.html#doanh-nghiep" class="menu-btn-gold" style="width:100%;height:46px;">Nhận Báo Giá Doanh Nghiệp</a>
+            <p style="font-size:12px;color:rgba(248,225,199,0.75);margin-top:10px;">Hotline B2B Phục Vụ 24/7: 0956 288 886</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="nv-footer-mount"></div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    (function () {
+      const grid = document.getElementById('menu-product-grid');
+      const pager = document.getElementById('menu-pagination');
+      const tabs = Array.from(document.querySelectorAll('.menu-tab'));
+      const sortEl = document.getElementById('menu-sort');
+
+      const params = new URLSearchParams(window.location.search);
+      let currentCat = params.get('cat') || 'all';
+      let currentSort = 'default';
+      let currentPage = 1;
+      const pageSize = 8;
+
+      function getItems() {
+        let list = [];
+        if (currentCat === 'hop') {
+          list = NVStore.BOXES.map(b => Object.assign({}, b, { isBox: true }));
+        } else if (currentCat === 'truyen-thong' || currentCat === 'hien-dai') {
+          list = NVStore.PRODUCTS.filter(p => p.category === currentCat);
+        } else {
+          list = NVStore.PRODUCTS.concat(NVStore.BOXES.map(b => Object.assign({}, b, { isBox: true })));
+        }
+
+        const copy = list.slice();
+        if (currentSort === 'price-asc') copy.sort((a, b) => a.price - b.price);
+        else if (currentSort === 'price-desc') copy.sort((a, b) => b.price - a.price);
+        else if (currentSort === 'name') copy.sort((a, b) => a.name.localeCompare(b.name, 'vi'));
+        return copy;
+      }
+
+      function render() {
+        tabs.forEach(t => t.classList.toggle('is-active', t.dataset.cat === currentCat));
+        const items = getItems();
+        const totalPages = Math.max(1, Math.ceil(items.length / pageSize));
+        if (currentPage > totalPages) currentPage = 1;
+
+        const slice = items.slice((currentPage - 1) * pageSize, currentPage * pageSize);
+        grid.innerHTML = slice.map(item => {
+          const href = item.isBox ? `box-detail.html?id=${item.id}` : `product.html?id=${item.id}`;
+          return `
+            <article class="product-card">
+              <a href="${href}" class="product-card-img-link">
+                <img src="${item.image}" alt="${item.name}">
+              </a>
+              <span class="product-card-tag">${item.tag}</span>
+              <a href="${href}" class="product-card-name">${item.name}</a>
+              <p class="product-card-desc">${item.description}</p>
+              <div class="product-card-price-row">
+                <span class="product-card-price">${NVStore.formatVND(item.price)}</span>
+                <span class="product-card-weight">${item.weight}</span>
+              </div>
+              <div class="product-card-actions">
+                <button type="button" class="btn-buy-sm" data-buy="${item.id}" data-box="${item.isBox ? '1' : '0'}">Mua Ngay</button>
+                <button type="button" class="btn-cart-sm" data-add="${item.id}" data-box="${item.isBox ? '1' : '0'}" title="Thêm vào giỏ hàng" aria-label="Thêm vào giỏ">
+                  <img src="assets/icons/03104f96-d926-4209-a810-9076a2437a00.svg" alt="" width="18" height="18">
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        // Phân trang
+        let pHtml = `<button type="button" class="page-btn" data-page="${Math.max(1, currentPage - 1)}">‹</button>`;
+        for (let i = 1; i <= totalPages; i++) {
+          pHtml += `<button type="button" class="page-btn ${i === currentPage ? 'is-active' : ''}" data-page="${i}">${i}</button>`;
+        }
+        pHtml += `<button type="button" class="page-btn" data-page="${Math.min(totalPages, currentPage + 1)}">›</button>`;
+        pager.innerHTML = pHtml;
+      }
+
+      tabs.forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentCat = btn.dataset.cat;
+          currentPage = 1;
+          render();
+        });
+      });
+
+      sortEl.addEventListener('change', () => {
+        currentSort = sortEl.value;
+        currentPage = 1;
+        render();
+      });
+
+      pager.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-page]');
+        if (!b) return;
+        currentPage = Number(b.dataset.page);
+        render();
+        document.getElementById('danh-sach-banh').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      grid.addEventListener('click', (e) => {
+        const buyBtn = e.target.closest('[data-buy]');
+        const addBtn = e.target.closest('[data-add]');
+        const target = buyBtn || addBtn;
+        if (!target) return;
+        const id = target.dataset.buy || target.dataset.add;
+        const isBox = target.dataset.box === '1';
+        const item = (isBox ? NVStore.BOXES : NVStore.PRODUCTS).find(x => x.id === id);
+        if (!item) return;
+        NVStore.addToCart({
+          id: item.id,
+          name: item.name,
+          variant: item.weight,
+          price: item.price,
+          qty: 1,
+          image: item.image
+        });
+        if (buyBtn) window.location.href = 'checkout.html';
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

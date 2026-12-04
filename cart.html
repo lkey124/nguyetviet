@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ Hàng — Nguyệt Việt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Maven+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="nv-header-mount"></div>
+
+    <main class="page-main">
+      <nav class="nv-breadcrumb">
+        <a href="index.html">Trang Chủ</a> / <a href="menu.html">Sản Phẩm</a> / <strong>Giỏ Hàng</strong>
+      </nav>
+
+      <div class="checkout-wrap">
+        <!-- Thanh 3 bước -->
+        <div class="stepper-bar">
+          <div class="step-node is-active">
+            <span class="step-num">1</span>
+            <div class="step-meta"><small>BƯỚC HIỆN TẠI</small><strong>Giỏ Hàng</strong></div>
+          </div>
+          <a href="checkout.html" class="step-node">
+            <span class="step-num">2</span>
+            <div class="step-meta"><small>TIẾP THEO</small><strong>Thông Tin Giao &amp; Thiệp Viết</strong></div>
+          </a>
+          <div class="step-node">
+            <span class="step-num">3</span>
+            <div class="step-meta"><small>HOÀN TẤT</small><strong>Thanh Toán An Tâm</strong></div>
+          </div>
+        </div>
+
+        <h1 style="font-family:var(--font-serif);font-size:28px;color:var(--do-dam);margin-bottom:20px;">Tuyển Tập Trong Giỏ Hàng</h1>
+
+        <div class="flow-grid">
+          <!-- Cột trái: Danh sách phẩm vật + Dịch vụ quà tặng -->
+          <div>
+            <div id="cart-items-list"></div>
+
+            <!-- Dịch vụ Mỹ Nghệ Quà Tặng & Cá Nhân Hóa -->
+            <div class="nv-card nv-card--tinted" style="margin-top:24px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                <div>
+                  <strong style="font-size:16px;color:var(--do-dam);">Dịch Vụ Mỹ Nghệ Quà Tặng &amp; Cá Nhân Hóa</strong>
+                  <p style="font-size:12px;color:var(--chu-phu);">Tất cả chi tiết được nghệ nhân Nguyệt Việt chăm chút cẩn trọng trao tay người thân</p>
+                </div>
+                <span style="background:#f5d388;color:#500211;font-size:10px;font-weight:700;padding:4px 10px;border-radius:99px;">ĐẶC QUYỀN TẶNG KÈM</span>
+              </div>
+
+              <div class="nv-card" style="margin-bottom:14px;padding:16px;">
+                <div style="display:flex;justify-content:space-between;gap:12px;">
+                  <strong style="font-size:14px;color:var(--do-dam);">Túi gấm quai lụa đỏ &amp; Phong ấn thiếc vàng Nguyệt Việt</strong>
+                  <span style="font-size:13px;font-weight:700;color:#7c4d0e;">Miễn phí (Tặng kèm)</span>
+                </div>
+                <p style="font-size:12px;color:var(--chu-phu);margin-top:4px;">Từng hộp bánh được bọc bằng túi gấm dệt hoa văn mây lành cổ điển, thắt nơ lụa tơ tằm và niêm phong bằng sáp thiếc dát kim thủ công.</p>
+              </div>
+
+              <div class="nv-card" style="padding:18px;">
+                <div style="display:flex;justify-content:space-between;margin-bottom:10px;">
+                  <strong style="font-size:14px;color:var(--do-dam);">Thiệp Thư Pháp Viết Tay Để Tặng</strong>
+                  <span style="font-size:11px;font-weight:700;color:var(--vang-vien);">NGHỆ NHÂN CHẤP BÚT</span>
+                </div>
+                <div class="form-grid-2">
+                  <div class="field-group" style="margin-bottom:0;">
+                    <label for="card-to">Tên người nhận trân quý:</label>
+                    <input type="text" id="card-to" class="field-input" placeholder="Ví dụ: Kính gửi Cha Mẹ / Đối tác Nguyễn Văn A...">
+                  </div>
+                  <div class="field-group" style="margin-bottom:0;">
+                    <label for="card-tpl">Mẫu câu chúc truyền thống:</label>
+                    <select id="card-tpl" class="field-input">
+                      <option>Nguyệt Viên Nhân Đoàn Viên - Phúc Thọ An Khang</option>
+                      <option>Trăng Rằm Tỏa Sáng - Vạn Sự Hanh Thông</option>
+                      <option>Tâm Giao Bền Chặt - Phú Quý Trường Tồn</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field-group" style="margin-top:12px;margin-bottom:0;">
+                  <label for="card-msg">Nội dung đề từ riêng (tối đa 150 ký tự):</label>
+                  <textarea id="card-msg" class="field-textarea" rows="2" maxlength="150" placeholder="Gửi trọn tình thân và lời tri ân sâu sắc nhất nhân dịp mùa trăng tròn sum vầy..."></textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cột phải: Tóm Tắt Đơn Hàng -->
+          <aside class="nv-card nv-card--top-accent">
+            <h2 style="font-family:var(--font-serif);font-size:20px;color:var(--do-dam);margin-bottom:16px;">Tóm Tắt Đơn Hàng</h2>
+
+            <p style="font-size:12px;font-weight:700;color:var(--chu-phu);margin-bottom:6px;">Mã Ưu Đãi Mùa Trăng (thử: DOANVIEN10)</p>
+            <div style="display:flex;gap:8px;margin-bottom:18px;">
+              <input type="text" id="voucher-input" class="field-input" placeholder="Nhập mã giảm giá">
+              <button type="button" id="btn-apply-voucher" class="nv-btn-primary" style="height:42px;padding:0 16px;font-size:13px;">Áp Dụng</button>
+            </div>
+
+            <div class="summary-row"><span>Tạm tính tiền bánh &amp; trà:</span><strong id="c-subtotal">0 vnđ</strong></div>
+            <div class="summary-row"><span>Mã giảm giá:</span><strong id="c-discount" style="color:#1a9c5a;">0 vnđ</strong></div>
+            <div class="summary-row"><span>Phí vận chuyển giữ nhiệt:</span><strong id="c-ship">Miễn phí</strong></div>
+
+            <div class="summary-total-row" style="margin:14px 0 6px;">
+              <strong style="font-size:16px;color:var(--do-dam);">Tổng Thanh Toán:</strong>
+              <strong id="c-total" style="font-family:var(--font-serif);font-size:26px;color:var(--do-dam);">0 vnđ</strong>
+            </div>
+            <p style="font-size:11px;color:var(--chu-phu);text-align:right;margin-bottom:18px;">(Đã bao gồm thuế giá trị gia tăng VAT)</p>
+
+            <a href="checkout.html" class="nv-btn-primary" style="width:100%;margin-bottom:10px;">Tiến Hành Đặt Hàng &amp; Thanh Toán →</a>
+            <a href="menu.html" class="nv-btn-outline" style="width:100%;height:42px;font-size:14px;margin-bottom:18px;">Tiếp tục dạo xem menu</a>
+
+            <div style="font-size:12px;color:var(--chu-phu);display:flex;flex-direction:column;gap:8px;padding-top:12px;border-top:1px solid rgba(124,24,40,0.1);">
+              <p>✓ Đổi trả 1 - 1 miễn phí trong 24H nếu không hài lòng chất lượng</p>
+              <p>✓ 100% nguyên liệu tự nhiên tinh tuyển, không chất bảo quản công nghiệp</p>
+              <p>✓ Bảo quản xe mát &amp; đóng khay đệm chân không chống dập nát</p>
+            </div>
+
+            <label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;margin-top:14px;cursor:pointer;">
+              <input type="checkbox" id="vat-check"> Yêu cầu xuất Hóa Đơn Điện Tử VAT
+            </label>
+
+            <div style="margin-top:18px;background:#fcece7;border-radius:10px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;">
+              <div>
+                <small style="display:block;font-size:10px;color:var(--chu-phu);">TRỢ LÝ ĐẶT BÁNH</small>
+                <strong style="font-size:13px;color:var(--do-dam);">Cần tư vấn đặt quà đoàn thể?</strong>
+              </div>
+              <span style="background:var(--do-dam);color:var(--kem);font-size:12px;font-weight:700;padding:6px 10px;border-radius:6px;">0123456789</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <div id="nv-footer-mount"></div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    (function () {
+      let discountRate = 0;
+
+      function renderCart() {
+        const cart = NVStore.getCart();
+        if (!cart.length) {
+          window.location.href = 'cart-empty.html';
+          return;
+        }
+
+        const list = document.getElementById('cart-items-list');
+        list.innerHTML = cart.map((item, idx) => `
+          <div class="cart-item-card">
+            <img class="cart-item-img" src="${item.image}" alt="${item.name}">
+            <div class="cart-item-body">
+              <div class="cart-item-top">
+                <div>
+                  <span style="font-size:10px;font-weight:700;color:var(--vang-vien);">BỘ QUÀ THƯỢNG PHẨM</span>
+                  <h3 class="cart-item-title">${item.name}</h3>
+                  <p style="font-size:12px;color:var(--chu-phu);">${item.variant || ''}</p>
+                </div>
+                <div style="text-align:right;">
+                  <strong style="font-family:var(--font-serif);font-size:18px;color:var(--do-dam);">${NVStore.formatVND(item.price)}</strong>
+                  <small style="display:block;font-size:11px;color:var(--chu-phu);">Đơn giá / chiếc</small>
+                </div>
+              </div>
+              <div class="cart-item-bottom">
+                <div style="display:flex;align-items:center;gap:14px;">
+                  <div class="qty-control" style="height:36px;">
+                    <button type="button" class="qty-btn" data-dec="${idx}" style="width:30px;font-size:15px;">−</button>
+                    <span class="qty-val" style="min-width:28px;font-size:14px;">${item.qty}</span>
+                    <button type="button" class="qty-btn" data-inc="${idx}" style="width:30px;font-size:15px;">+</button>
+                  </div>
+                  <span style="font-size:13px;color:var(--chu-phu);">Thành tiền: <strong style="color:var(--do-dam);">${NVStore.formatVND(item.price * item.qty)}</strong></span>
+                </div>
+                <button type="button" class="btn-remove-item" data-rem="${idx}">🗑 Xóa</button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+
+        const subtotal = NVStore.getCartSubtotal();
+        const discount = Math.round(subtotal * discountRate);
+        const ship = subtotal >= 800000 ? 0 : 45000;
+        const total = Math.max(0, subtotal - discount + ship);
+
+        document.getElementById('c-subtotal').textContent = NVStore.formatVND(subtotal);
+        document.getElementById('c-discount').textContent = discount ? '-' + NVStore.formatVND(discount) : '0 vnđ';
+        document.getElementById('c-ship').textContent = ship === 0 ? 'Miễn phí' : NVStore.formatVND(ship);
+        document.getElementById('c-total').textContent = NVStore.formatVND(total);
+      }
+
+      document.getElementById('cart-items-list').addEventListener('click', (e) => {
+        const dec = e.target.closest('[data-dec]');
+        const inc = e.target.closest('[data-inc]');
+        const rem = e.target.closest('[data-rem]');
+        if (dec) { NVStore.updateQty(Number(dec.dataset.dec), -1); renderCart(); }
+        if (inc) { NVStore.updateQty(Number(inc.dataset.inc), 1); renderCart(); }
+        if (rem) { NVStore.removeItem(Number(rem.dataset.rem)); renderCart(); }
+      });
+
+      document.getElementById('btn-apply-voucher').addEventListener('click', () => {
+        const code = document.getElementById('voucher-input').value.trim().toUpperCase();
+        if (code === 'DOANVIEN10' || code === 'TRANGVANG') {
+          discountRate = 0.1;
+          NVStore.showToast('Áp dụng mã giảm giá 10% thành công!');
+          renderCart();
+        } else {
+          NVStore.showToast('Mã ưu đãi không hợp lệ. Thử nhập DOANVIEN10');
+        }
+      });
+
+      renderCart();
+    })();
+  </script>
+</body>
+</html>

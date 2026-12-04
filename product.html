@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi Tiết Bánh Trung Thu — Nguyệt Việt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Maven+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="nv-header-mount"></div>
+
+    <main class="page-main">
+      <nav class="nv-breadcrumb">
+        <a href="index.html">Trang Chủ</a> / <a href="menu.html">Sản Phẩm</a> / <strong id="bc-name">Hương Sắc Tràng An</strong>
+      </nav>
+
+      <section class="detail-container">
+        <!-- Cột trái: Ảnh lớn + 4 Thumbnail + Cá nhân hóa -->
+        <div>
+          <div class="detail-main-img">
+            <img id="detail-main-photo" src="assets/images/b9267ade-453e-48c1-bed1-97df44422247.png" alt="Chi tiết bánh">
+          </div>
+          <div class="detail-thumbs" id="detail-thumbs"></div>
+
+          <div class="personalize-box">
+            <div class="personalize-head">
+              <span>✎ NGHỆ THUẬT KHẮC TÊN &amp; CÁ NHÂN HÓA</span>
+              <span class="free-badge">MIỄN PHÍ</span>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px;">
+                <label for="p-engrave">1. Khắc laser mạ vàng lên nắp hộp (Tối đa 24 ký tự):</label>
+                <span id="p-engrave-len">0/24</span>
+              </div>
+              <input type="text" id="p-engrave" class="nv-input" maxlength="24" placeholder="Ví dụ: Kính Chúc Gia Đình An Khang...">
+            </div>
+
+            <div>
+              <p style="font-size:12px;font-weight:600;margin-bottom:8px;">2. Thiệp thư pháp phong bao chúc phúc (Viết tay thủ công):</p>
+              <div class="option-radio-grid" id="card-options">
+                <label class="option-radio-card is-selected">
+                  <input type="radio" name="giftCard" value="Phúc Thọ An Khang" checked>
+                  <span><strong>Phúc Thọ An Khang</strong><br>Tặng kèm mặc định</span>
+                </label>
+                <label class="option-radio-card">
+                  <input type="radio" name="giftCard" value="Đoàn Viên Vạn Sự">
+                  <span><strong>Đoàn Viên Vạn Sự</strong><br>Tặng kèm mặc định</span>
+                </label>
+                <label class="option-radio-card">
+                  <input type="radio" name="giftCard" value="Tự Soạn Lời Chúc">
+                  <span><strong>Tự Soạn Lời Chúc</strong><br>Tặng kèm mặc định</span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <p style="font-size:12px;font-weight:600;margin-bottom:8px;">3. Quy cách vỏ xách ngoài:</p>
+              <div class="option-radio-grid option-radio-grid--2" id="bag-options">
+                <label class="option-radio-card is-selected">
+                  <input type="radio" name="outerBag" value="Túi Gấm Đỏ Thêu Chỉ Kim" data-extra="0" checked>
+                  <span><strong>Túi Gấm Đỏ Thêu Chỉ Kim</strong><br>Tặng kèm mặc định</span>
+                </label>
+                <label class="option-radio-card">
+                  <input type="radio" name="outerBag" value="Rương Gỗ Khóa Đồng" data-extra="150000">
+                  <span><strong>Rương Gỗ Khóa Đồng</strong><br>+150.000₫</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="guarantees-row">
+            <div>
+              <strong style="display:block;color:var(--do-dam);margin-bottom:2px;">Vận Chuyển Xe Lạnh 18°C</strong>
+              Giữ chuẩn lớp vỏ xốp thơm trong 2H nội thành
+            </div>
+            <div>
+              <strong style="display:block;color:var(--do-dam);margin-bottom:2px;">Đổi Mới 1-1 Hoàng Gia</strong>
+              Cam kết hoàn hảo từ mỹ thuật sơn mài đến vị bánh
+            </div>
+          </div>
+        </div>
+
+        <!-- Cột phải: Thông tin & Mua hàng -->
+        <div>
+          <div class="detail-badge-row">
+            <span class="badge-bestseller">BÁN CHẠY #1</span>
+            <span id="detail-tag" style="font-size:12px;color:var(--vang-vien);font-weight:700;">TINH HOA TRUYỀN THỐNG</span>
+          </div>
+
+          <h1 class="detail-title" id="detail-title">Hương Sắc Tràng An</h1>
+          <p style="font-size:14px;color:var(--do-ruou);margin-bottom:6px;">★★★★★ <strong id="detail-rating" style="color:var(--phu);">5/5</strong></p>
+
+          <div class="detail-price-box">
+            <p class="detail-price" id="detail-price">310.000 VNĐ</p>
+            <p class="detail-vat-note">Đã bao gồm thuế GTGT (VAT 8%), bộ dao dĩa gỗ dừa thượng phẩm và túi gấm lụa hoàng triều xách tay.</p>
+          </div>
+
+          <p style="font-size:12px;font-weight:700;color:var(--chu-phu);letter-spacing:0.6px;">BỘ PHẨM VẬT THƯỢNG PHẨM GỒM:</p>
+          <div class="detail-specs-grid">
+            <div class="detail-spec-item">
+              <strong>Thập Cẩm Vị Cổ Bát Bửu</strong>
+              150g · 2 Trứng Muối
+            </div>
+            <div class="detail-spec-item">
+              <strong>Hạt Sen Cốm Non Làng Vòng</strong>
+              150g · Hạt Sen Tây Hồ
+            </div>
+            <div class="detail-spec-item">
+              <strong>Lava Trứng Muối Hoàng Kim</strong>
+              150g · Chảy Tan Thơm Béo
+            </div>
+            <div class="detail-spec-item">
+              <strong>Bánh Dẻo Hương Bưởi Cổ</strong>
+              150g · Nếp Thơm Cái Hoa Vàng
+            </div>
+          </div>
+
+          <div class="detail-bonus-bar">
+            <span>Kèm 01 Hũ Trà Cổ Thụ Shan Tuyết Tà Xùa 50g</span>
+            <strong>TẶNG TRỌN BỘ</strong>
+          </div>
+
+          <div class="detail-cta-row">
+            <div class="qty-control">
+              <button type="button" class="qty-btn" id="qty-minus">−</button>
+              <span class="qty-val" id="qty-val">1</span>
+              <button type="button" class="qty-btn" id="qty-plus">+</button>
+            </div>
+            <button type="button" class="nv-btn-primary" id="btn-add-cart" style="flex:1;">THÊM VÀO GIỎ HÀNG</button>
+          </div>
+          <button type="button" class="btn-instant-buy" id="btn-buy-now">⚡ MUA NGAY</button>
+        </div>
+      </section>
+
+      <!-- Sản Phẩm Khác -->
+      <section class="product-grid-wrap" style="padding-top:12px;padding-bottom:72px;">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:24px;">
+          <h2 style="font-family:var(--font-serif);font-size:28px;color:var(--do-dam);">SẢN PHẨM KHÁC</h2>
+          <a href="menu.html" style="font-size:14px;font-weight:700;color:var(--do-ruou);">Xem Toàn Bộ 8 Bộ Phẩm Vật →</a>
+        </div>
+        <div class="product-grid" id="related-grid"></div>
+      </section>
+    </main>
+
+    <div id="nv-footer-mount"></div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id') || 'banh-44';
+      const product = NVStore.PRODUCTS.find(p => p.id === id) || NVStore.PRODUCTS[0];
+
+      let qty = 1;
+      let bagExtra = 0;
+
+      document.title = `${product.name} — Nguyệt Việt`;
+      document.getElementById('bc-name').textContent = product.name;
+      document.getElementById('detail-tag').textContent = product.tag;
+      document.getElementById('detail-title').textContent = product.name;
+      document.getElementById('detail-rating').textContent = product.rating || '5/5';
+
+      const mainPhoto = document.getElementById('detail-main-photo');
+      mainPhoto.src = product.gallery[0];
+      mainPhoto.alt = product.name;
+
+      const thumbsWrap = document.getElementById('detail-thumbs');
+      thumbsWrap.innerHTML = product.gallery.map((src, idx) => `
+        <button type="button" class="detail-thumb ${idx === 0 ? 'is-active' : ''}" data-src="${src}">
+          <img src="${src}" alt="${product.name} ${idx + 1}">
+        </button>
+      `).join('');
+
+      thumbsWrap.addEventListener('click', (e) => {
+        const t = e.target.closest('.detail-thumb');
+        if (!t) return;
+        document.querySelectorAll('.detail-thumb').forEach(x => x.classList.remove('is-active'));
+        t.classList.add('is-active');
+        mainPhoto.src = t.dataset.src;
+      });
+
+      function updatePrice() {
+        document.getElementById('detail-price').textContent = NVStore.formatVND(product.price + bagExtra).toUpperCase();
+      }
+
+      document.getElementById('p-engrave').addEventListener('input', (e) => {
+        document.getElementById('p-engrave-len').textContent = `${e.target.value.length}/24`;
+      });
+
+      document.querySelectorAll('#card-options input, #bag-options input').forEach(inp => {
+        inp.addEventListener('change', () => {
+          const group = inp.closest('.option-radio-grid');
+          group.querySelectorAll('.option-radio-card').forEach(c => c.classList.remove('is-selected'));
+          inp.closest('.option-radio-card').classList.add('is-selected');
+          if (inp.name === 'outerBag') {
+            bagExtra = Number(inp.dataset.extra || 0);
+            updatePrice();
+          }
+        });
+      });
+
+      document.getElementById('qty-minus').addEventListener('click', () => {
+        if (qty > 1) { qty--; document.getElementById('qty-val').textContent = qty; }
+      });
+      document.getElementById('qty-plus').addEventListener('click', () => {
+        qty++; document.getElementById('qty-val').textContent = qty;
+      });
+
+      function addCurrent(goCheckout) {
+        const card = document.querySelector('input[name="giftCard"]:checked')?.value || 'Phúc Thọ An Khang';
+        const bag = document.querySelector('input[name="outerBag"]:checked')?.value || 'Túi Gấm Đỏ Thêu Chỉ Kim';
+        const engrave = document.getElementById('p-engrave').value.trim();
+        NVStore.addToCart({
+          id: product.id,
+          name: product.name,
+          variant: `${bag} · Thiệp ${card}${engrave ? ' · Khắc: ' + engrave : ''}`,
+          price: product.price + bagExtra,
+          qty: qty,
+          image: product.image
+        });
+        if (goCheckout) window.location.href = 'checkout.html';
+      }
+
+      document.getElementById('btn-add-cart').addEventListener('click', () => addCurrent(false));
+      document.getElementById('btn-buy-now').addEventListener('click', () => addCurrent(true));
+
+      // Sản phẩm khác
+      const others = NVStore.PRODUCTS.filter(p => p.id !== product.id).slice(0, 4);
+      document.getElementById('related-grid').innerHTML = others.map(item => `
+        <article class="product-card">
+          <a href="product.html?id=${item.id}" class="product-card-img-link"><img src="${item.image}" alt="${item.name}"></a>
+          <span class="product-card-tag">${item.tag}</span>
+          <a href="product.html?id=${item.id}" class="product-card-name">${item.name}</a>
+          <p class="product-card-desc">${item.description}</p>
+          <div class="product-card-price-row">
+            <span class="product-card-price">${NVStore.formatVND(item.price)}</span>
+            <span class="product-card-weight">${item.weight}</span>
+          </div>
+          <div class="product-card-actions">
+            <a href="product.html?id=${item.id}" class="btn-buy-sm">Mua Ngay</a>
+          </div>
+        </article>
+      `).join('');
+
+      updatePrice();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quét Mã VietQR Chuyển Khoản — Nguyệt Việt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Maven+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="nv-header-mount"></div>
+
+    <main class="page-main">
+      <nav class="nv-breadcrumb">
+        <a href="index.html">Trang Chủ</a> / <a href="cart.html">Giỏ Hàng</a> / <strong>Thanh Toán VietQR</strong>
+      </nav>
+
+      <div class="checkout-wrap">
+        <div class="stepper-bar">
+          <a href="cart.html" class="step-node is-done">
+            <span class="step-num">1</span>
+            <div class="step-meta"><small>ĐÃ HOÀN TẤT</small><strong>Giỏ Hàng</strong></div>
+          </a>
+          <a href="checkout.html" class="step-node is-done">
+            <span class="step-num">2</span>
+            <div class="step-meta"><small>ĐÃ HOÀN TẤT</small><strong>Thông Tin Giao &amp; Thiệp Viết</strong></div>
+          </a>
+          <div class="step-node is-active">
+            <span class="step-num">3</span>
+            <div class="step-meta"><small>HOÀN TẤT</small><strong>Thanh Toán An Tâm</strong></div>
+          </div>
+        </div>
+
+        <div class="flow-grid">
+          <section class="nv-card nv-card--top-accent">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+              <div>
+                <p style="font-size:11px;font-weight:700;color:var(--vang-vien);letter-spacing:0.8px;">CỔNG THANH TOÁN TỨC THÌ 24/7</p>
+                <h1 style="font-family:var(--font-serif);font-size:28px;color:var(--do-dam);">Quét Mã VietQR Chuyển Khoản</h1>
+              </div>
+              <span id="qr-timer" style="background:#fcece7;color:var(--do-ruou);font-size:13px;font-weight:700;padding:6px 14px;border-radius:99px;">⏱ Mã QR hiệu lực: 14:59</span>
+            </div>
+
+            <div class="qr-layout">
+              <div class="qr-frame">
+                <div style="display:flex;justify-content:space-between;font-size:11px;font-weight:700;color:var(--do-dam);">
+                  <span>Vietcombank</span>
+                  <span style="background:#f5d388;padding:2px 6px;border-radius:4px;">NAPAS 247</span>
+                </div>
+                <img src="assets/images/88eba370-6387-423e-b71d-1be1ede2ff47.png" alt="Mã VietQR chuyển khoản Nguyệt Việt">
+                <p style="font-size:11px;color:var(--chu-phu);">Chạm giữ để lưu mã QR</p>
+              </div>
+
+              <div>
+                <div class="bank-row">
+                  <div><small>NGÂN HÀNG THỤ HƯỞNG</small><strong>Vietcombank</strong></div>
+                </div>
+                <div class="bank-row">
+                  <div><small>CHỦ TÀI KHOẢN</small><strong>CTY NGUYỆT VIỆT</strong></div>
+                </div>
+                <div class="bank-row">
+                  <div><small>SỐ TÀI KHOẢN THỤ HƯỞNG</small><strong id="copy-stk">0011 0088 8888</strong></div>
+                  <button type="button" class="btn-copy" data-copy="001100888888">Sao chép</button>
+                </div>
+                <div class="bank-row">
+                  <div><small>SỐ TIỀN CHUẨN XÁC</small><strong id="qr-amount">1.970.000 vnđ</strong></div>
+                  <button type="button" class="btn-copy" id="btn-copy-amt">Sao chép</button>
+                </div>
+                <div class="bank-row">
+                  <div><small>NỘI DUNG CHUYỂN KHOẢN (BẮT BUỘC)</small><strong id="qr-memo">NV8896 NGUYEN TRONG NGHIA</strong></div>
+                  <button type="button" class="btn-copy" id="btn-copy-memo">Sao chép</button>
+                </div>
+              </div>
+            </div>
+
+            <div style="background:#fdf5f1;border-radius:10px;padding:14px 18px;font-size:13px;color:var(--chu-phu);margin-bottom:20px;">
+              <strong style="color:var(--do-dam);display:block;margin-bottom:4px;">⚡ Xác nhận đơn hàng tự động tốc hành</strong>
+              Hệ thống Nguyệt Việt kết nối trực tiếp cổng Napas247, tự động duyệt đơn và gửi tin nhắn SMS / Email hóa đơn ngay khi tài khoản ghi nhận giao dịch (thông thường chỉ mất 3 – 5 giây).
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;">
+              <a href="order-success.html" class="nv-btn-primary" style="min-width:250px;">✓ Tôi Đã Chuyển Khoản Thành Công</a>
+              <a href="checkout.html" style="font-size:14px;color:var(--chu-phu);font-weight:600;">⇄ Đổi phương thức thanh toán khác</a>
+            </div>
+          </section>
+
+          <aside style="display:flex;flex-direction:column;gap:20px;">
+            <div class="nv-card">
+              <h2 class="form-section-title">Chi Tiết Đơn Hàng</h2>
+              <div id="qr-items" style="display:flex;flex-direction:column;gap:12px;margin-bottom:16px;"></div>
+              <div class="summary-total-row" style="padding:12px 0;border-top:1px solid rgba(124,24,40,0.12);">
+                <strong>Tổng Thanh Toán:</strong>
+                <strong id="qr-total-side" style="font-family:var(--font-serif);font-size:24px;color:var(--do-dam);">0 vnđ</strong>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;">
+                <a href="invoice.html" class="nv-btn-outline" style="height:40px;font-size:13px;">In Phiếu Thu</a>
+                <a href="invoice.html" class="nv-btn-outline" style="height:40px;font-size:13px;">Tải Hóa Đơn PDF</a>
+              </div>
+            </div>
+
+            <div class="nv-card">
+              <h3 style="font-size:14px;font-weight:700;color:var(--do-dam);margin-bottom:10px;">THÔNG TIN GIAO HÀNG</h3>
+              <p style="font-size:14px;"><strong id="qr-cust-name">Nguyễn Trọng Nghĩa</strong></p>
+              <p id="qr-cust-phone" style="font-size:13px;color:var(--chu-phu);">0918 293 888</p>
+              <p id="qr-cust-addr" style="font-size:13px;color:var(--chu-phu);margin-top:6px;">Biệt thự số 08, Phố Tràng Tiền, Quận Hoàn Kiếm, Hà Nội</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <div id="nv-footer-mount"></div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    (function () {
+      const order = NVStore.getLastOrder();
+      const amtStr = NVStore.formatVND(order.total);
+      const memo = `${order.code.replace(/-/g, '')} ${(order.customerName || 'KHACH HANG').toUpperCase()}`;
+
+      document.getElementById('qr-amount').textContent = amtStr;
+      document.getElementById('qr-total-side').textContent = amtStr;
+      document.getElementById('qr-memo').textContent = memo;
+      document.getElementById('qr-cust-name').textContent = order.customerName;
+      document.getElementById('qr-cust-phone').textContent = order.phone;
+      document.getElementById('qr-cust-addr').textContent = order.address;
+
+      document.getElementById('qr-items').innerHTML = (order.items || []).map(item => `
+        <div style="display:flex;gap:10px;align-items:center;">
+          <img src="${item.image}" alt="${item.name}" style="width:48px;height:48px;border-radius:6px;object-fit:cover;">
+          <div style="flex:1;">
+            <strong style="font-size:13px;color:var(--do-dam);display:block;">${item.name} × ${item.qty}</strong>
+          </div>
+          <strong style="font-size:13px;color:var(--do-dam);">${NVStore.formatVND(item.price * item.qty)}</strong>
+        </div>
+      `).join('');
+
+      document.querySelector('[data-copy="001100888888"]').addEventListener('click', () => {
+        navigator.clipboard?.writeText('001100888888');
+        NVStore.showToast('Đã sao chép số tài khoản!');
+      });
+      document.getElementById('btn-copy-amt').addEventListener('click', () => {
+        navigator.clipboard?.writeText(String(order.total));
+        NVStore.showToast('Đã sao chép số tiền!');
+      });
+      document.getElementById('btn-copy-memo').addEventListener('click', () => {
+        navigator.clipboard?.writeText(memo);
+        NVStore.showToast('Đã sao chép nội dung chuyển khoản!');
+      });
+
+      // Đồng hồ đếm ngược 15 phút
+      let sec = 14 * 60 + 57;
+      setInterval(() => {
+        if (sec > 0) sec--;
+        const m = String(Math.floor(sec / 60)).padStart(2, '0');
+        const s = String(sec % 60).padStart(2, '0');
+        document.getElementById('qr-timer').textContent = `⏱ Mã QR hiệu lực: ${m}:${s}`;
+      }, 1000);
+    })();
+  </script>
+</body>
+</html>

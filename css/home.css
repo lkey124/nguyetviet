@@ -1,0 +1,970 @@
+/* ==========================================================================
+   Nguyệt Việt — Trang Chủ (Figma 573:24864)
+   ========================================================================== */
+
+/* --- 1. Hero Banner PC (4 Slides Auto + Drag) --- */
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 640px;
+  overflow: hidden;
+  user-select: none;
+  cursor: grab;
+}
+
+.hero-banner:active {
+  cursor: grabbing;
+}
+
+.hero-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s var(--ease-figma-inout);
+  will-change: transform;
+}
+
+.hero-track.is-dragging {
+  transition: none;
+}
+
+.hero-slide {
+  position: relative;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 640px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.hero-slide--1 { background-color: #321214; color: #fff8ee; }
+.hero-slide--2 { background-color: #efa84d; color: #6b1d2f; }
+.hero-slide--3 { background-color: #011142; color: #d4af37; }
+.hero-slide--4 { background-color: #7e775a; color: #fff8ee; }
+
+.hero-slide-media {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 640px;
+  width: 60%;
+  min-width: 720px;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 28%, #000 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 28%, #000 100%);
+}
+
+.hero-slide-media--full {
+  left: 0;
+  width: 100%;
+  min-width: 100%;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.hero-slide-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+
+.hero-slide-fade {
+  display: none;
+}
+
+.hero-slide-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 24px 82px;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.hero-slide--1 .hero-eyebrow,
+.hero-slide--4 .hero-eyebrow { color: #f8e1c7; }
+.hero-slide--2 .hero-eyebrow { color: #6b1d2f; }
+.hero-slide--3 .hero-eyebrow { color: #d4af37; }
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  max-width: 696px;
+}
+
+.hero-desc {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 28px;
+  max-width: 558px;
+}
+
+.hero-slide--1 .hero-desc,
+.hero-slide--4 .hero-desc { color: #f8e1c7; }
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.hero-actions .nv-btn-cream {
+  min-width: 198px;
+}
+
+.hero-slide--3 .nv-btn-cream { color: #d4af37; }
+.hero-slide--3 .nv-btn-cream:hover { background-color: #d4af37; color: #011142; }
+.hero-slide--4 .nv-btn-cream { color: #7e775a; }
+.hero-slide--4 .nv-btn-cream:hover { background-color: #321214; color: #fff8ee; }
+
+/* Chấm chỉ báo slide kín đáo ở góc dưới trái */
+.hero-dots {
+  position: absolute;
+  left: 82px;
+  bottom: 32px;
+  z-index: 5;
+  display: flex;
+  gap: 10px;
+}
+
+.hero-dot {
+  width: 28px;
+  height: 4px;
+  border-radius: 99px;
+  background: rgba(255, 248, 238, 0.35);
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.hero-dot.is-active {
+  width: 48px;
+  background: #fff8ee;
+}
+
+/* --- 2. Showcase Carousel 5 Bánh (Figma 1479:42817) --- */
+.cake-showcase {
+  position: relative;
+  width: 100%;
+  height: 782px;
+  background-color: var(--nen);
+  overflow: hidden;
+}
+
+.cake-title-window {
+  position: absolute;
+  top: 108px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(640px, 90%);
+  height: 72px;
+  overflow: hidden;
+  z-index: 5;
+}
+
+.cake-title-track {
+  display: flex;
+  flex-direction: column;
+  transition: transform 1.4s var(--ease-carousel);
+}
+
+.cake-title-item {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  color: var(--do-dam);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cake-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.cake-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: transform 1.4s var(--ease-carousel), opacity 1.1s ease, width 1.4s var(--ease-carousel), height 1.4s var(--ease-carousel);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Các vị trí tương đối so với slide đang chọn (slot -2, -1, 0, +1, +2) */
+.cake-item[data-slot="0"] {
+  width: 675px;
+  height: 465px;
+  transform: translate(-50%, -48%) scale(1);
+  z-index: 4;
+  opacity: 1;
+}
+
+.cake-item[data-slot="-1"] {
+  width: 296px;
+  height: 190px;
+  transform: translate(calc(-50% - 545px), -34%) scale(1);
+  z-index: 2;
+  opacity: 1;
+}
+
+.cake-item[data-slot="1"] {
+  width: 296px;
+  height: 190px;
+  transform: translate(calc(-50% + 545px), -34%) scale(1);
+  z-index: 2;
+  opacity: 1;
+}
+
+.cake-item[data-slot="-2"] {
+  width: 296px;
+  height: 190px;
+  transform: translate(calc(-50% - 1050px), -34%) scale(0.9);
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cake-item[data-slot="2"] {
+  width: 296px;
+  height: 190px;
+  transform: translate(calc(-50% + 1050px), -34%) scale(0.9);
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cake-backdrop {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 100%;
+  height: 86%;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: all 1.4s var(--ease-carousel);
+}
+
+.cake-backdrop-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cake-backdrop-tint {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: hard-light;
+}
+
+.cake-hero-img {
+  position: relative;
+  z-index: 2;
+  width: 78%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s var(--ease-figma-out);
+  filter: drop-shadow(0 16px 28px rgba(50, 18, 20, 0.25));
+}
+
+.cake-item[data-slot="0"]:hover .cake-hero-img {
+  transform: scale(1.04);
+}
+
+.cake-controls {
+  position: absolute;
+  left: 50%;
+  bottom: 92px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  z-index: 6;
+}
+
+.cake-nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: var(--do-ruou);
+  border: 1px solid var(--kem-header);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s var(--ease-figma-out), background-color 0.25s ease;
+}
+
+.cake-nav-btn:hover {
+  background-color: var(--do-dam);
+  transform: scale(1.1);
+}
+
+.cake-nav-btn--next img {
+  transform: rotate(180deg);
+}
+
+/* --- 3. Bản đồ Trăng Việt / Sản phẩm cửa hàng (Figma 1405:21320) --- */
+.home-section {
+  width: 100%;
+  padding: 80px 122px;
+}
+
+.catalog-header {
+  border-bottom: 4px solid var(--do-ruou);
+  padding-bottom: 12px;
+  margin-bottom: 32px;
+}
+
+.section-eyebrow {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--do-ruou);
+  margin-bottom: 12px;
+}
+
+.section-title-lg {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  color: var(--do-ruou);
+}
+
+.section-title-md {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 52px;
+  color: var(--do-ruou);
+}
+
+.category-banners {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.category-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 300px;
+  border-radius: 30px;
+  overflow: hidden;
+  padding: 0 67px 36px;
+  transition: transform 0.35s var(--ease-figma-out), box-shadow 0.35s var(--ease-figma-out);
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px rgba(50, 18, 20, 0.16);
+}
+
+.category-card--traditional {
+  border: 7px solid var(--cam-truyen-thong);
+}
+
+.category-card--modern {
+  border: 7px solid var(--do-hien-dai);
+}
+
+.category-card-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-figma-out);
+}
+
+.category-card:hover .category-card-bg {
+  transform: scale(1.03);
+}
+
+.pill-cta {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 200px;
+  height: 45px;
+  padding: 0 20px;
+  border-radius: 30px;
+  color: var(--trang-n2);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 16px;
+  transition: transform 0.3s var(--ease-figma-out), background-color 0.3s var(--ease-figma-out), box-shadow 0.3s ease;
+}
+
+.pill-cta--orange { background-color: var(--cam-truyen-thong); }
+.pill-cta--red { background-color: var(--do-nut-hien-dai); }
+
+.category-card:hover .pill-cta {
+  transform: translateX(6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.pill-cta img {
+  width: 24px;
+  height: 13px;
+  transform: rotate(180deg);
+}
+
+/* --- 4. Câu chuyện Nguyệt Việt (Figma 573:24978) --- */
+.story-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 64px;
+  margin-bottom: 48px;
+}
+
+.story-copy {
+  flex: 0 0 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.story-desc {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--chu-phu);
+}
+
+.story-photo {
+  flex: 1;
+  height: 360px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.story-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.value-col {
+  border-top: 1px solid var(--vang-vien);
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.value-tag {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--do-ruou);
+}
+
+.value-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.3;
+  color: var(--do-ruou);
+}
+
+.value-desc {
+  font-size: 16px;
+  line-height: 28px;
+  color: var(--chu-phu);
+}
+
+/* --- 5. Quà tặng doanh nghiệp (Figma 573:25000) --- */
+.corporate-section {
+  background-color: var(--do-ruou);
+  padding: 64px 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 64px;
+}
+
+.corporate-copy {
+  flex: 0 0 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.corporate-eyebrow {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: var(--kem-header);
+}
+
+.corporate-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 52px;
+  color: var(--kem);
+}
+
+.corporate-desc {
+  font-size: 16px;
+  line-height: 28px;
+  color: var(--kem-header);
+}
+
+.corporate-tags {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.6px;
+  color: var(--kem-header);
+}
+
+.corporate-copy .nv-btn-cream {
+  width: 286px;
+}
+
+.corporate-photo {
+  flex: 1;
+  height: 360px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.corporate-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --- 6. Hộp quà cá nhân hóa (Figma 573:24955) --- */
+.custom-box-section {
+  background-color: var(--kem-header);
+  padding: 64px 122px;
+  display: flex;
+  align-items: center;
+  gap: 76px;
+}
+
+.custom-box-left {
+  flex: 0 0 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.custom-box-img {
+  width: 100%;
+  height: 490px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.custom-box-name {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: var(--do-ruou);
+}
+
+.custom-box-note {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--chu-phu);
+}
+
+.custom-box-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.custom-service-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.custom-service-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.custom-service-item img {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.custom-service-item h4 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: var(--do-ruou);
+  margin-bottom: 8px;
+}
+
+.custom-service-item p {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--chu-phu);
+}
+
+.custom-box-right .nv-btn-primary {
+  width: 230px;
+}
+
+/* --- 7. Chuyện dưới trăng & Đánh giá khách hàng (Figma 573:25008) --- */
+.journal-grid {
+  display: grid;
+  grid-template-columns: 582px 1fr;
+  gap: 32px;
+  margin-top: 32px;
+  margin-bottom: 64px;
+}
+
+.featured-article {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.featured-article-img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.featured-article-title {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  color: var(--do-ruou);
+}
+
+.featured-article-desc {
+  font-size: 16px;
+  line-height: 28px;
+  color: var(--chu-phu);
+}
+
+.featured-article-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: var(--do-ruou);
+  transition: gap 0.3s ease;
+}
+
+.featured-article:hover .featured-article-link {
+  gap: 18px;
+}
+
+.related-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.related-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border: 1px solid var(--do-ruou);
+  padding-right: 20px;
+  transition: transform 0.3s var(--ease-figma-out), box-shadow 0.3s ease;
+}
+
+.related-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(124, 24, 40, 0.1);
+}
+
+.related-card img {
+  width: 172px;
+  height: 180px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.related-card-tag {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.6px;
+  color: var(--chu-phu);
+  margin-bottom: 10px;
+}
+
+.related-card-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.3;
+  color: var(--do-ruou);
+  margin-bottom: 10px;
+}
+
+.related-card-desc {
+  font-size: 16px;
+  line-height: 28px;
+  color: var(--chu-phu);
+}
+
+/* Đánh giá khách hàng */
+.reviews-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding-top: 10px;
+}
+
+.reviews-preview-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 40px;
+  color: var(--do-ruou);
+  text-align: center;
+}
+
+.reviews-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  width: 100%;
+}
+
+.review-metric-card {
+  background-color: var(--trang);
+  border: 3px solid var(--do-ruou);
+  border-radius: 8px;
+  padding: 24px 24px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.review-metric-name {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 21px;
+  color: var(--chu-xam);
+}
+
+.review-metric-score-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.review-metric-score {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 52px;
+  color: var(--do-dam);
+}
+
+.review-metric-max {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--chu-xam);
+}
+
+.review-metric-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: var(--hong-nhat);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.review-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.review-stars img {
+  width: 15px;
+  height: 14.25px;
+}
+
+.review-metric-text {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--chu-xam);
+  text-align: center;
+}
+
+.review-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 200px;
+  height: 45px;
+  border-radius: 30px;
+  background-color: var(--do-ruou);
+  color: var(--trang-n2);
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.5s var(--ease-figma-out), transform 0.5s var(--ease-figma-out), box-shadow 0.5s var(--ease-figma-out);
+}
+
+.review-cta-btn:hover {
+  background-color: var(--do-dam);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(124, 24, 40, 0.25);
+}
+
+/* --- Responsive Tablet & Mobile --- */
+@media (max-width: 1200px) {
+  .home-section,
+  .corporate-section,
+  .custom-box-section {
+    padding: 64px 40px;
+  }
+  .story-copy,
+  .corporate-copy,
+  .custom-box-left {
+    flex: 1 1 45%;
+  }
+  .journal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-banner,
+  .hero-slide {
+    height: 540px;
+  }
+  .hero-slide-content {
+    padding: 48px 28px 0;
+  }
+  .hero-title {
+    font-size: 34px;
+    line-height: 44px;
+  }
+  .hero-slide-media {
+    width: 100%;
+    min-width: 0;
+    opacity: 0.35;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .hero-slide-fade {
+    display: none;
+  }
+  .hero-dots {
+    left: 28px;
+  }
+  .cake-showcase {
+    height: 620px;
+  }
+  .cake-title-item {
+    font-size: 32px;
+  }
+  .cake-item[data-slot="0"] {
+    width: 82%;
+    max-width: 480px;
+    height: 340px;
+  }
+  .cake-item[data-slot="-1"],
+  .cake-item[data-slot="1"] {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .story-top,
+  .corporate-section,
+  .custom-box-section {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .story-photo,
+  .corporate-photo,
+  .custom-box-img {
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+  }
+  .values-grid,
+  .reviews-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .category-card {
+    height: 220px;
+    padding: 0 24px 24px;
+  }
+  .section-title-lg {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  .related-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 0 16px 0;
+  }
+  .related-card img {
+    width: 100%;
+    height: 180px;
+  }
+  .related-card > div {
+    padding: 0 16px;
+  }
+}

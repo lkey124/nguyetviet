@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quá Trình Giao Hàng — Nguyệt Việt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Maven+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="nv-header-mount"></div>
+
+    <main class="page-main">
+      <!-- Banner đầu trang Quá Trình Giao Hàng (Figma 129:3508) -->
+      <section class="delivery-banner">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:20px;">
+          <div>
+            <p style="font-size:11px;color:#f5d388;letter-spacing:0.8px;margin-bottom:8px;">DỊCH VỤ NGỰ GIAO BẢO ÔN HOÀNG TRIỀU</p>
+            <h1 style="font-family:var(--font-serif);font-size:34px;color:var(--kem);margin-bottom:8px;">Hành Trình Sản Phẩm Đến Tay Khách Hàng</h1>
+            <p style="font-size:13px;color:var(--kem-header);">Mã Đơn: <strong id="del-code">#NV-2026-8896</strong> · Thanh toán: VietQR Đã đối soát</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="invoice.html" class="menu-btn-ghost" style="height:40px;">In Phiếu Đơn</a>
+            <a href="invoice.html" class="menu-btn-ghost" style="height:40px;">Tải Hóa Đơn</a>
+            <a href="tel:0988234888" class="menu-btn-gold" style="height:40px;">Liên Hệ Tài Xế</a>
+          </div>
+        </div>
+
+        <div class="delivery-status-bar">
+          <div>
+            <small style="display:block;font-size:11px;color:#f5d388;">TRẠNG THÁI VẬN HÀNH</small>
+            <strong style="font-size:18px;">Đang được vận chuyển</strong>
+          </div>
+          <div style="text-align:right;">
+            <small style="display:block;font-size:11px;color:#f5d388;">THỜI GIAN ƯỚC TÍNH</small>
+            <strong style="font-family:var(--font-serif);font-size:24px;">20 PHÚT NỮA</strong>
+          </div>
+        </div>
+      </section>
+
+      <div class="checkout-wrap">
+        <div class="flow-grid">
+          <div style="display:flex;flex-direction:column;gap:24px;">
+            <!-- Bản đồ GPS & Nhiệt độ khoang xe -->
+            <section class="nv-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                <div>
+                  <h2 style="font-family:var(--font-serif);font-size:20px;color:var(--do-dam);">Lộ Trình Vận Chuyển Hỏa Tốc</h2>
+                  <p style="font-size:12px;color:var(--chu-phu);">Hành trình ngự giao khép kín bảo quản hương vị cung đình</p>
+                </div>
+                <span style="background:#e6f6ec;color:#127a44;font-size:11px;font-weight:700;padding:4px 10px;border-radius:99px;">● Định vị vệ tinh GPS</span>
+              </div>
+
+              <img src="assets/images/44d011e5-1b63-41d7-bed1-f47d711335c1.png" alt="Bản đồ lộ trình giao hàng" style="width:100%;border-radius:10px;margin-bottom:16px;">
+
+              <div class="form-grid-3">
+                <div style="background:#fdf5f1;border-radius:8px;padding:12px;">
+                  <small style="font-size:10px;color:var(--chu-phu);">NHIỆT ĐỘ KHOANG</small>
+                  <strong style="display:block;font-size:18px;color:var(--do-dam);">18.2°C</strong>
+                </div>
+                <div style="background:#fdf5f1;border-radius:8px;padding:12px;">
+                  <small style="font-size:10px;color:var(--chu-phu);">ĐỘ ẨM LƯU TRỮ</small>
+                  <strong style="display:block;font-size:18px;color:var(--do-dam);">55%</strong>
+                </div>
+                <div style="background:#fdf5f1;border-radius:8px;padding:12px;">
+                  <small style="font-size:10px;color:var(--chu-phu);">QUÁ TRÌNH GIAO HÀNG</small>
+                  <strong style="display:block;font-size:18px;color:var(--do-dam);">Nguyên Vẹn</strong>
+                </div>
+              </div>
+
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;background:#fcece7;border-radius:10px;padding:14px 16px;margin-top:14px;flex-wrap:wrap;">
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <img src="assets/images/77dda021-b058-4c40-b050-5a6e30a21d4e.png" alt="Tài xế Trần Minh Tuấn" style="width:48px;height:48px;border-radius:99px;object-fit:cover;">
+                  <div>
+                    <strong style="display:block;font-size:15px;color:var(--do-dam);">Trần Minh Tuấn</strong>
+                    <small style="color:var(--chu-phu);">Biển số: 29D-889.68 · Xe lạnh chuyên dụng</small>
+                  </div>
+                </div>
+                <a href="tel:0988234888" class="nv-btn-primary" style="height:38px;font-size:13px;">📞 Gọi 0988.234.xxx</a>
+              </div>
+            </section>
+
+            <!-- Quá Trình Đơn Hàng -->
+            <section class="nv-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                <h2 style="font-family:var(--font-serif);font-size:20px;color:var(--do-dam);">Quá Trình Đơn Hàng</h2>
+                <span style="font-size:11px;font-weight:700;color:var(--vang-vien);">5 GIAI ĐOẠN HOÀN BỊ</span>
+              </div>
+
+              <div class="timeline-step">
+                <span class="timeline-dot">✓</span>
+                <div style="flex:1;">
+                  <div style="display:flex;justify-content:space-between;"><strong>Tiếp nhận &amp; Xác thực tín ước</strong><small>14:35</small></div>
+                  <p style="font-size:12px;color:var(--chu-phu);">Hệ thống ghi nhận đơn hàng và đối soát thành công thanh toán qua cổng điện tử VietQR.</p>
+                </div>
+              </div>
+              <div class="timeline-step">
+                <span class="timeline-dot">✓</span>
+                <div style="flex:1;">
+                  <div style="display:flex;justify-content:space-between;"><strong>Nghệ nhân tuyển lựa mỹ vị tươi mới</strong><small>14:50</small></div>
+                  <p style="font-size:12px;color:var(--chu-phu);">Đích thân Nghệ nhân bếp bánh kiểm tra độ bóng vỏ nướng, hương cốm Vòng và định lượng trà cổ thụ Shan Tuyết.</p>
+                </div>
+              </div>
+              <div class="timeline-step">
+                <span class="timeline-dot">✓</span>
+                <div style="flex:1;">
+                  <div style="display:flex;justify-content:space-between;"><strong>Thư pháp mạ vàng &amp; Niêm phong sáp son gấm lụa</strong><small>15:15</small></div>
+                  <p style="font-size:12px;color:var(--chu-phu);">Chấp bút thủ công thư pháp chúc phúc trên giấy điệp, đóng ấn sáp son triều Nguyễn và lót vải lụa tơ tằm Vạn Phúc.</p>
+                </div>
+              </div>
+              <div class="timeline-step">
+                <span class="timeline-dot">✓</span>
+                <div style="flex:1;">
+                  <div style="display:flex;justify-content:space-between;"><strong>Đóng hộp bảo ôn &amp; Khởi hành xe lạnh chuyên dụng</strong><small>15:35</small></div>
+                  <p style="font-size:12px;color:var(--chu-phu);">Bàn giao kiện hàng vào khoang xe lạnh cân bằng chấn động tại Showroom 18 Tràng Tiền.</p>
+                </div>
+              </div>
+              <div class="timeline-step" style="background:#fdf5eb;padding:14px;border-radius:8px;border:none;margin-top:8px;">
+                <span class="timeline-dot timeline-dot--current">●</span>
+                <div style="flex:1;">
+                  <div style="display:flex;justify-content:space-between;"><strong>Đang di chuyển hỏa tốc trên trục Tràng Tiền <span style="background:var(--do-dam);color:#fff;font-size:10px;padding:2px 6px;border-radius:4px;margin-left:6px;">HIỆN TẠI</span></strong><small>15:45</small></div>
+                  <p style="font-size:12px;color:var(--chu-phu);">Xe lạnh đang vượt qua giao lộ Hàng Bài – Tràng Tiền. Khoảng cách hiện tại đến biệt thự: 1.2 km.</p>
+                </div>
+              </div>
+              <div class="timeline-step" style="border:none;">
+                <span class="timeline-dot timeline-dot--pending">○</span>
+                <div style="flex:1;">
+                  <div style="display:flex;justify-content:space-between;color:var(--chu-xam);"><strong>Bàn giao tận tay khách quý &amp; Đồng kiểm phẩm vật</strong><small>16:15 (Dự kiến)</small></div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <aside style="display:flex;flex-direction:column;gap:20px;">
+            <div class="nv-card">
+              <h2 class="form-section-title">Danh Mục Phẩm Vật</h2>
+              <div id="del-items" style="display:flex;flex-direction:column;gap:12px;margin-bottom:16px;"></div>
+              <div class="summary-total-row" style="padding-top:12px;border-top:1px solid rgba(124,24,40,0.12);">
+                <strong>Tổng thanh toán:</strong>
+                <strong id="del-total" style="font-family:var(--font-serif);font-size:24px;color:var(--do-dam);">0 vnđ</strong>
+              </div>
+            </div>
+
+            <div class="nv-card">
+              <h2 class="form-section-title">Thông Tin Thụ Hưởng</h2>
+              <p style="font-size:14px;"><strong id="del-name">Nguyễn Trọng Nghĩa</strong></p>
+              <p id="del-phone" style="font-size:13px;color:var(--chu-phu);">0918 293 888</p>
+              <p id="del-addr" style="font-size:13px;color:var(--chu-phu);margin-top:6px;">Biệt thự số 08, Phố Tràng Tiền, Quận Hoàn Kiếm, Hà Nội</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <div id="nv-footer-mount"></div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    (function () {
+      const order = NVStore.getLastOrder();
+      document.getElementById('del-code').textContent = '#' + order.code;
+      document.getElementById('del-name').textContent = order.customerName;
+      document.getElementById('del-phone').textContent = order.phone;
+      document.getElementById('del-addr').textContent = order.address;
+      document.getElementById('del-total').textContent = NVStore.formatVND(order.total);
+
+      document.getElementById('del-items').innerHTML = (order.items || []).map(item => `
+        <div style="display:flex;gap:10px;align-items:center;">
+          <img src="${item.image}" alt="${item.name}" style="width:50px;height:50px;border-radius:6px;object-fit:cover;">
+          <div style="flex:1;">
+            <strong style="font-size:13px;color:var(--do-dam);display:block;">${item.name} × ${item.qty}</strong>
+          </div>
+          <strong style="font-size:13px;color:var(--do-dam);">${NVStore.formatVND(item.price * item.qty)}</strong>
+        </div>
+      `).join('');
+    })();
+  </script>
+</body>
+</html>
