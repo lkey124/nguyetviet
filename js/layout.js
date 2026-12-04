@@ -5,6 +5,16 @@
 (function (window, document) {
   'use strict';
 
+  // Bật true để ẩn toàn bộ trang con & tính năng khác, chỉ hiển thị duy nhất Trang Chủ.
+  // Đổi thành false bất cứ lúc nào để mở lại toàn bộ 20 trang đầy đủ.
+  const DEMO_HOME_ONLY = true;
+
+  const currentPage = (window.location.pathname || '').split('/').pop() || 'index.html';
+  if (DEMO_HOME_ONLY && currentPage !== '' && currentPage !== 'index.html') {
+    window.location.replace('index.html');
+    return;
+  }
+
   function getActiveNav() {
     const path = (window.location.pathname || '').split('/').pop() || 'index.html';
     if (path === '' || path === 'index.html') return 'home';
@@ -146,5 +156,26 @@
     renderHeader();
     renderFooter();
     window.addEventListener('nv:cart-updated', updateCartBadge);
+
+    if (DEMO_HOME_ONLY) {
+      // Ẩn badge giỏ hàng trên chế độ chỉ xem Trang Chủ
+      const badge = document.getElementById('nv-cart-badge');
+      if (badge) badge.style.display = 'none';
+
+      // Chặn toàn bộ liên kết dẫn sang trang con, giữ nguyên tại Trang Chủ
+      document.body.addEventListener('click', function (e) {
+        const link = e.target.closest('a[href]');
+        if (!link) return;
+        const href = (link.getAttribute('href') || '').trim();
+        if (!href || href.startsWith('#') || href === 'index.html' || href === './' || href === '/') return;
+        e.preventDefault();
+        e.stopPropagation();
+        if (window.NVStore && window.NVStore.showToast) {
+          window.NVStore.showToast('Tính năng đang tạm ẩn — Hiện chỉ mở xem trước Trang Chủ');
+        }
+      }, true);
+    }
   });
+
+  window.NV_DEMO_HOME_ONLY = DEMO_HOME_ONLY;
 })(window, document);

@@ -118,7 +118,13 @@
         const slot = el.getAttribute('data-slot');
         const productId = el.getAttribute('data-product-id');
         if (slot === '0' && productId) {
-          window.location.href = `product.html?id=${encodeURIComponent(productId)}`;
+          if (window.NV_DEMO_HOME_ONLY) {
+            if (window.NVStore && window.NVStore.showToast) {
+              window.NVStore.showToast('Tính năng đang tạm ẩn — Hiện chỉ mở xem trước Trang Chủ');
+            }
+          } else {
+            window.location.href = `product.html?id=${encodeURIComponent(productId)}`;
+          }
         } else {
           active = i;
           updateSlots();
