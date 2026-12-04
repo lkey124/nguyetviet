@@ -170,9 +170,6 @@
         if (!href || href.startsWith('#') || href === 'index.html' || href === './' || href === '/') return;
         e.preventDefault();
         e.stopPropagation();
-        if (window.NVStore && window.NVStore.showToast) {
-          window.NVStore.showToast('Tính năng đang tạm ẩn — Hiện chỉ mở xem trước Trang Chủ');
-        }
       }, true);
     }
   });
