@@ -872,99 +872,355 @@
   box-shadow: 0 8px 20px rgba(124, 24, 40, 0.25);
 }
 
-/* --- Responsive Tablet & Mobile --- */
+/* --- Responsive Tablet (769px - 1024px, khớp 100% Figma Tablet 1917:56900) --- */
 @media (max-width: 1200px) {
   .home-section,
   .corporate-section,
   .custom-box-section {
-    padding: 64px 40px;
-  }
-  .story-copy,
-  .corporate-copy,
-  .custom-box-left {
-    flex: 1 1 45%;
-  }
-  .journal-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 900px) {
-  .hero-banner,
-  .hero-slide {
-    height: 540px;
-  }
-  .hero-slide-content {
-    padding: 48px 28px 0;
-  }
-  .hero-title {
-    font-size: 34px;
-    line-height: 44px;
-  }
-  .hero-slide-media {
-    width: 100%;
-    min-width: 0;
-    opacity: 0.35;
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
-  .hero-slide-fade {
-    display: none;
-  }
-  .hero-dots {
-    left: 28px;
-  }
-  .cake-showcase {
-    height: 620px;
-  }
-  .cake-title-item {
-    font-size: 32px;
-  }
-  .cake-item[data-slot="0"] {
-    width: 82%;
-    max-width: 480px;
-    height: 340px;
-  }
-  .cake-item[data-slot="-1"],
-  .cake-item[data-slot="1"] {
-    opacity: 0;
-    pointer-events: none;
+    padding: 56px 56px;
   }
   .story-top,
   .corporate-section,
   .custom-box-section {
+    gap: 40px;
+  }
+  .story-copy,
+  .corporate-copy,
+  .custom-box-left {
+    flex: 1 1 46%;
+  }
+  .journal-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  /* Hero Banner Tablet: 455px cao, giữ bố cục 2 bên sắc nét */
+  .hero-banner,
+  .hero-slide,
+  .hero-slide-media {
+    height: 455px;
+  }
+  .hero-slide-media {
+    width: 60%;
+    min-width: 560px;
+  }
+  .hero-slide-media--full {
+    width: 100%;
+    min-width: 100%;
+  }
+  .hero-slide-content {
+    padding: 0 0 12px 56px;
+    max-width: 520px;
+    gap: 16px;
+  }
+  .hero-eyebrow {
+    font-size: 12px;
+    line-height: 18px;
+  }
+  .hero-title {
+    font-size: 34px;
+    line-height: 42px;
+  }
+  .hero-desc {
+    font-size: 13px;
+    line-height: 21px;
+    max-width: 400px;
+  }
+  .hero-actions .nv-btn-cream {
+    height: 40px;
+    min-width: 156px;
+    font-size: 13px;
+  }
+  .hero-actions .nv-link-explore {
+    font-size: 13px;
+  }
+  .hero-dots {
+    left: 56px;
+    bottom: 20px;
+  }
+
+  /* Carousel 5 Bánh Tablet: giữ đủ 3 bánh hiển thị (giữa + 2 bên) */
+  .cake-showcase {
+    height: 556px;
+  }
+  .cake-title-window {
+    top: 72px;
+    height: 56px;
+  }
+  .cake-title-item {
+    height: 56px;
+    font-size: 34px;
+    line-height: 44px;
+  }
+  .cake-item[data-slot="0"] {
+    width: 480px;
+    height: 330px;
+  }
+  .cake-item[data-slot="-1"] {
+    width: 210px;
+    height: 136px;
+    transform: translate(calc(-50% - 390px), -34%) scale(1);
+    opacity: 1;
+  }
+  .cake-item[data-slot="1"] {
+    width: 210px;
+    height: 136px;
+    transform: translate(calc(-50% + 390px), -34%) scale(1);
+    opacity: 1;
+  }
+  .cake-controls {
+    bottom: 58px;
+    gap: 72px;
+  }
+
+  /* Bản đồ Trăng Việt Tablet */
+  .category-card {
+    height: 215px;
+    border-radius: 22px;
+    border-width: 5px;
+    padding: 0 44px 24px;
+  }
+  .pill-cta {
+    width: 165px;
+    height: 36px;
+    font-size: 13px;
+    padding: 0 16px;
+  }
+  .section-title-lg {
+    font-size: 34px;
+    line-height: 42px;
+  }
+  .section-title-md,
+  .corporate-title {
+    font-size: 26px;
+    line-height: 36px;
+  }
+  .corporate-eyebrow {
+    font-size: 18px;
+  }
+  .story-photo,
+  .corporate-photo {
+    height: 270px;
+  }
+  .custom-box-img {
+    height: 360px;
+  }
+  .related-card img {
+    width: 130px;
+    height: 150px;
+  }
+  .related-card-title {
+    font-size: 18px;
+  }
+  .related-card-desc {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+
+/* --- Responsive Mobile (<= 768px, khớp 100% Figma Mobile 1597:35979) --- */
+@media (max-width: 768px) {
+  .home-section,
+  .corporate-section,
+  .custom-box-section {
+    padding: 40px 20px;
+  }
+
+  /* Hero Banner Mobile: 2 tầng trên (ảnh) - dưới (chữ + nút căn giữa) */
+  .hero-banner,
+  .hero-slide {
+    height: auto;
+    min-height: 560px;
+  }
+  .hero-slide {
     flex-direction: column;
-    gap: 32px;
+    align-items: stretch;
+    justify-content: flex-start;
+  }
+  .hero-slide-media,
+  .hero-slide-media--full {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    width: 100%;
+    min-width: 100%;
+    height: 245px;
+    opacity: 1;
+    -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+  }
+  .hero-slide-media img {
+    object-position: center center;
+  }
+  .hero-slide-content {
+    padding: 16px 20px 52px;
+    max-width: 100%;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .hero-eyebrow {
+    font-size: 12px;
+    line-height: 18px;
+  }
+  .hero-title {
+    font-size: 26px;
+    line-height: 34px;
+  }
+  .hero-desc {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .hero-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+  }
+  .hero-actions .nv-btn-cream {
+    width: 210px;
+    height: 44px;
+    font-size: 14px;
+  }
+  .hero-actions .nv-link-explore {
+    padding: 4px 0;
+    font-size: 14px;
+  }
+  .hero-dots {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 18px;
+  }
+
+  /* Carousel 5 Bánh Mobile */
+  .cake-showcase {
+    height: 420px;
+  }
+  .cake-title-window {
+    top: 34px;
+    height: 44px;
+  }
+  .cake-title-item {
+    height: 44px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .cake-item[data-slot="0"] {
+    width: 250px;
+    height: 195px;
+    transform: translate(-50%, -46%) scale(1);
+  }
+  .cake-item[data-slot="-1"] {
+    width: 120px;
+    height: 86px;
+    transform: translate(calc(-50% - 205px), -42%) scale(1);
+    opacity: 0.9;
+  }
+  .cake-item[data-slot="1"] {
+    width: 120px;
+    height: 86px;
+    transform: translate(calc(-50% + 205px), -42%) scale(1);
+    opacity: 0.9;
+  }
+  .cake-controls {
+    bottom: 34px;
+    gap: 48px;
+  }
+  .cake-nav-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  /* Bản đồ Trăng Việt / Sản phẩm cửa hàng Mobile */
+  .catalog-header {
+    margin-bottom: 20px;
+    border-bottom-width: 2px;
+  }
+  .section-eyebrow {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+  .section-title-lg {
+    font-size: 26px;
+    line-height: 34px;
+  }
+  .section-title-md,
+  .corporate-title {
+    font-size: 24px;
+    line-height: 34px;
+  }
+  .category-banners {
+    gap: 16px;
+  }
+  .category-card {
+    height: 112px;
+    border-radius: 16px;
+    border-width: 4px;
+    padding: 0 16px 12px;
+  }
+  .pill-cta {
+    width: 134px;
+    height: 28px;
+    font-size: 11px;
+    padding: 0 12px;
+  }
+  .pill-cta img {
+    width: 15px;
+    height: 9px;
+  }
+
+  /* Các khối nội dung xếp dọc 1 cột trên Mobile */
+  .story-top,
+  .corporate-section,
+  .custom-box-section {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .story-copy,
+  .corporate-copy,
+  .custom-box-left {
+    flex: none;
+    width: 100%;
   }
   .story-photo,
   .corporate-photo,
   .custom-box-img {
     width: 100%;
-    height: auto;
-    max-height: 360px;
+    height: 220px;
+  }
+  .corporate-copy .nv-btn-cream,
+  .custom-box-right .nv-btn-primary {
+    width: 100%;
   }
   .values-grid,
+  .journal-grid,
   .reviews-cards-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
-  .category-card {
+  .featured-article-img {
     height: 220px;
-    padding: 0 24px 24px;
   }
-  .section-title-lg {
-    font-size: 32px;
-    line-height: 40px;
+  .related-articles {
+    gap: 24px;
   }
   .related-card {
     flex-direction: column;
     align-items: flex-start;
-    padding: 0 0 16px 0;
+    border: none;
+    padding: 0;
+    gap: 12px;
   }
   .related-card img {
     width: 100%;
-    height: 180px;
+    height: 240px;
+    border-radius: 4px;
   }
-  .related-card > div {
-    padding: 0 16px;
+  .reviews-preview-title {
+    font-size: 24px;
+    line-height: 32px;
   }
 }

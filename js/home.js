@@ -96,8 +96,11 @@
         if (diff < -Math.floor(total / 2)) diff += total;
         el.setAttribute('data-slot', String(diff));
       });
-      titleTrack.style.transform = `translateY(-${active * 72}px)`;
+      const titleH = titleTrack.firstElementChild ? titleTrack.firstElementChild.offsetHeight : 72;
+      titleTrack.style.transform = `translateY(-${active * titleH}px)`;
     }
+
+    window.addEventListener('resize', updateSlots);
 
     if (prevBtn) {
       prevBtn.addEventListener('click', () => {
