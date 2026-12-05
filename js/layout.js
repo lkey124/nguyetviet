@@ -7,7 +7,7 @@
 
   // Bật true để ẩn toàn bộ trang con & tính năng khác, chỉ hiển thị duy nhất Trang Chủ.
   // Đổi thành false bất cứ lúc nào để mở lại toàn bộ 20 trang đầy đủ.
-  const DEMO_HOME_ONLY = true;
+  const DEMO_HOME_ONLY = false;
 
   const currentPage = (window.location.pathname || '').split('/').pop() || 'index.html';
   if (DEMO_HOME_ONLY && currentPage !== '' && currentPage !== 'index.html') {
